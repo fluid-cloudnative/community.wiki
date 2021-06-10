@@ -2,11 +2,11 @@
 
 The Fluid Project holds bi-weekly community online meeting.
 
-**Meeting Application:** [ZOOM Meeting](https://oppo.zoom.com.cn/)
+**Meeting Application:** [ZOOM Meeting](https://zoom.com.cn/j/6938583790?pwd=U2g3bnNleFo3bDhIaEtRMUU3aUFmdz09)
 
-**Meeting Link:** [`xxxx`](xxxxx)
+**Meeting Link:** [`693 858 3790`](https://zoom.com.cn/j/6938583790?pwd=U2g3bnNleFo3bDhIaEtRMUU3aUFmdz09)
 
-**Meeting Passcode:** `xxxx`
+**Meeting Passcode:** `111111`
 
 **Time zone:** `Beijing, Shanghai`
 
