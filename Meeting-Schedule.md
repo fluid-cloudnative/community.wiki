@@ -18,4 +18,4 @@ The Fluid Project holds bi-weekly community online meeting.
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
-| 2021/06/16 19:00 |@顾荣| |Kick off Meeting and Community Introduction|[Minutes & Recode]() 
+| 2021/06/16 19:00 |@顾荣| |Kick-off Meeting and Community Introduction|[Minutes & Record]() 
