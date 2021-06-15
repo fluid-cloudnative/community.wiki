@@ -2,9 +2,9 @@
 
 The Fluid Project holds bi-weekly community online meeting.
 
-**Meeting Application:** [ZOOM Meeting](https://zoom.com.cn/j/6938583790?pwd=U2g3bnNleFo3bDhIaEtRMUU3aUFmdz09)
+**Meeting Application:** [Tencent Meeting](https://meeting.tencent.com/s/Q8akuM2OgLDW)
 
-**Meeting Link:** [`693 858 3790`](https://zoom.com.cn/j/6938583790?pwd=U2g3bnNleFo3bDhIaEtRMUU3aUFmdz09)
+**Meeting Link:** [`729 5297 8820`](https://meeting.tencent.com/s/Q8akuM2OgLDW)
 
 **Meeting Passcode:** `111111`
 
@@ -18,4 +18,4 @@ The Fluid Project holds bi-weekly community online meeting.
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
-| 2021/06/16 19:00 |@顾荣| | |[Minutes & Recode]() 
+| 2021/06/16 19:00 |@顾荣| |Kick off Meeting and Community Introduction|[Minutes & Recode]() 
