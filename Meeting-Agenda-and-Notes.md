@@ -27,8 +27,6 @@ Minutes:
 - The introduction of the project background, goal, governance model, and the plan
 - Question and answer
 
-Attachments:
-- [attachment-1](link)
 
 Video Records:
 
