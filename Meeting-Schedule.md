@@ -18,4 +18,4 @@ The Fluid Project holds bi-weekly community online meeting.
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
-| 2021/06/16 19:00 |@顾荣| |Kick-off Meeting and Community Introduction|[Minutes & Record]() 
+| 2021/06/16 19:00 |@顾荣|@顾荣<br>@车漾<br>@谢远东<br> @徐之浩<br> @仇伶伟<br> @周佩杰<br> @马浩<br> @Ni Wang<br> @刘留<br> @陈国旺<br> @李思勉|Kick-off Meeting and Community Introduction|[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20210616) 
