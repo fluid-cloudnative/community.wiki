@@ -4,7 +4,7 @@ Topic:
 - 
  1) Self-introduction
  2) The introduction of the project background, goal, governance model, and the plan
- 3）Question and answer
+ 3) Question and answer
 
 Speaker:
 - @Rong Gu
