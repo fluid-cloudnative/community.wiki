@@ -1,5 +1,5 @@
 ## Community Meeting Minutes
-### Template: Date 2021/06/16
+### 2021/06/16
 Topic:
 - 
  1) Self-introduction
