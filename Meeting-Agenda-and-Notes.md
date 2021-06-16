@@ -7,20 +7,20 @@ Topic:
  3) Question and answer
 
 Speaker:
-- @Rong Gu
+- @顾荣
 
 Attendees:
-- @Rong Gu
-- @Yang Che
-- @Yuandong Xie
-- @ZhiHao Xu
-- @Lingwei Qiu
-- @Peijie Zhou
-- @Hao Ma
+- @顾荣
+- @车漾
+- @谢远东
+- @徐之浩
+- @仇伶玮
+- @周佩洁
+- @马浩
 - @Ni Wang
-- @Liu Liu
-- @Guowang Chen
-- @Simian Li
+- @刘留
+- @陈国旺
+- @李思勉
 
 Minutes:
 - Self-introduction 
