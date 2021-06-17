@@ -14,6 +14,8 @@ The Fluid Project holds bi-weekly community online meeting.
 
 **Language:** `Simplified Chinese`
 
+If you want to add your proposed agenda items, demo or feature requests, please check [here](https://docs.google.com/document/d/1RMMzvlkGz7INSGDMZqZlXzipEN8ga2xuMCZvPYoTOPo/edit?usp=sharing).
+
 ***
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
