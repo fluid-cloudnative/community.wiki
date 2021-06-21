@@ -30,4 +30,4 @@ Minutes:
 
 Video Records:
 
-- [2021-06-16-topic](link)
+- [2021-06-16-topic](https://www.youtube.com/watch?v=2pj8lKlWPQo)
