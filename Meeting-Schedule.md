@@ -21,4 +21,4 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
 | 2021/06/16 19:00 |@顾荣|@顾荣<br>@车漾<br>@谢远东<br> @徐之浩<br> @仇伶伟<br> @周佩洁<br> @马浩<br> @Ni Wang<br> @刘留<br> @陈国旺<br> @李思勉|Kick-off Meeting and Community Introduction|[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20210616) 
-| 2021/06/30 19:00 |@顾荣@谢远东|@顾荣<br>@车漾<br>@谢远东<br> @徐之浩<br> @仇伶伟<br> @Changjian Gao<br> @马浩<br> @Ni Wang<br> @wei wei<br> @陈国旺<br> @李思勉|Kick-off Meeting and Community Introduction|[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20210630) 
+| 2021/06/30 19:00 |@顾荣@谢远东|@顾荣<br>@车漾<br>@谢远东<br> @徐之浩<br> @仇伶伟<br> @Changjian Gao<br> @马浩<br> @wei wei<br> @陈国旺<br> @李思勉|Kick-off Meeting and Community Introduction|[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20210630) 
