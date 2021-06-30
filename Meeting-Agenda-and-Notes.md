@@ -3,10 +3,13 @@
 Topic:
 - 
  1) Self-introduction
- 2) 
- 3) Show a demo
+ 2) Fluid GooseFS Runtime Proposal 
+ 3) Question and answer
+ 4) Show a demo
+
 Speaker:
 - @顾荣
+- @谢远东
 
 Attendees:
 - @顾荣
@@ -14,22 +17,21 @@ Attendees:
 - @谢远东
 - @徐之浩
 - @仇伶玮
-- @周佩洁
+- @Changjian Gao
 - @马浩
-- @Ni Wang
-- @刘留
+- @wei wei
 - @陈国旺
 - @李思勉
 
 Minutes:
 - Self-introduction 
-- The introduction of the project background, goal, governance model, and the plan
+- Fluid GooseFS Runtime Proposal
 - Question and answer
-
+- Show a demo
 
 Video Records:
 
-- [2021-06-16-topic](https://www.youtube.com/watch?v=2pj8lKlWPQo)
+- [2021-06-30-topic](https://www.youtube.com/watch?v=_GI6uHdeXTI)
 
 
 ### 2021/06/16
