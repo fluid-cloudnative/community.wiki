@@ -3,7 +3,7 @@
 Topic:
 - 
  1) Self-introduction
- 2) Fluid GooseFS Runtime Proposal 
+ 2) Add Tencent GooseFS Runtime Proposal
  3) Question and answer
  4) Show a demo
 
@@ -25,7 +25,7 @@ Attendees:
 
 Minutes:
 - Self-introduction 
-- Fluid GooseFS Runtime Proposal
+- Add Tencent GooseFS Runtime Proposal
 - Question and answer
 - Show a demo
 
