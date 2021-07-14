@@ -63,6 +63,10 @@ Minutes:
 - Question and answer
 - Show a demo
 
+
+Attachments:
+- [Fluid_Roadmap](https://github.com/fluid-cloudnative/community/wiki/meeting-doc/20210714/Fluid_RoadmapV0.3-new.pdf)
+
 Video Records:
 
 - [2021-06-30-topic](https://www.youtube.com/watch?v=_GI6uHdeXTI)
