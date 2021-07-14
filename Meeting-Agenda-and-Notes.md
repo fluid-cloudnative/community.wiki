@@ -1,4 +1,38 @@
 ## Community Meeting Minutes
+### 2021/07/14
+Topic:
+- 
+Fluid-Elastic Dataset for Kubernetes
+1) Why Fluid
+2) What's Fluid
+3) Fluid Architecture
+4) Roadmap
+
+Speaker:
+- @顾荣
+- @车漾
+
+Attendees:
+- @顾荣
+- @车漾
+- @谢远东
+- @徐之浩
+- @仇伶玮
+- @周佩洁
+- @尹文兵
+- @陈国旺
+- @李思勉
+
+Minutes:
+
+1) Why Fluid
+2) What's Fluid
+3) Fluid Architecture
+4) Roadmap
+
+Video Records:
+
+- [2021-07-14-topic](https://www.youtube.com/watch?v=hDKmIP-BpXc)
 ### 2021/06/30
 Topic:
 - 
