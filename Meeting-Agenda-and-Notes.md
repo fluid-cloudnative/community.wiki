@@ -31,7 +31,7 @@ Minutes:
 4) Roadmap
 
 Attachments:
-- [Fluid_Roadmap](https://github.com/fluid-cloudnative/community/wiki/meeting-doc/20210714/Fluid_RoadmapV0.3-new.pdf)
+- [Fluid_Roadmap](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20210714/Fluid_RoadmapV0.3-new.pdf)
 
 Video Records:
 
