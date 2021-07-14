@@ -30,6 +30,9 @@ Minutes:
 3) Fluid Architecture
 4) Roadmap
 
+Attachments:
+- [Fluid_Roadmap](https://github.com/fluid-cloudnative/community/wiki/meeting-doc/20210714/Fluid_RoadmapV0.3-new.pdf)
+
 Video Records:
 
 - [2021-07-14-topic](https://www.youtube.com/watch?v=hDKmIP-BpXc)
@@ -62,10 +65,6 @@ Minutes:
 - Add Tencent GooseFS Runtime Proposal
 - Question and answer
 - Show a demo
-
-
-Attachments:
-- [Fluid_Roadmap](https://github.com/fluid-cloudnative/community/wiki/meeting-doc/20210714/Fluid_RoadmapV0.3-new.pdf)
 
 Video Records:
 
