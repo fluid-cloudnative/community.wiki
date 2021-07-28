@@ -36,7 +36,7 @@ Attachments:
 
 Video Records:
 
-- [2021-07-28-topic]()
+- [2021-07-28-topic](https://www.youtube.com/watch?v=X1IOaOj0KqA)
 
 ### 2021/07/14
 Topic:
