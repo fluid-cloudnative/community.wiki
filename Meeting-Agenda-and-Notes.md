@@ -32,7 +32,7 @@ Minutes:
 4) Show a demo
 
 Attachments:
-- [Fluid_Roadmap]()
+- [Fluid_Roadmap](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20210728/Fluid双周会-20210728.pptx)
 
 Video Records:
 
