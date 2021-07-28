@@ -32,7 +32,7 @@ Minutes:
 4) Show a demo
 
 Attachments:
-- [2021-07-28](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20210728/Fluid双周会-20210728.pptx)
+- [2021-07-28](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20210728/Fluid20210728.pptx)
 
 Video Records:
 
