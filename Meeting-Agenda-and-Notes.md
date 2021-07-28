@@ -2,6 +2,42 @@
 ### 2021/07/14
 Topic:
 - 
+Optimize pod scheduling through fluid
+1) The background of the topic
+2) Existing problems
+3) Architecture and function
+4) Show a demo
+
+Speaker:
+- @顾荣
+- @仇伶玮
+
+Attendees:
+- @顾荣
+- @车漾
+- @谢远东
+- @徐之浩
+- @仇伶玮
+- @陈国旺
+- @李思勉
+
+Minutes:
+
+1) The background of the topic
+2) Existing problems
+3) Architecture and function
+4) Show a demo
+
+Attachments:
+- [Fluid_Roadmap]()
+
+Video Records:
+
+- [2021-07-28-topic]()
+
+### 2021/07/14
+Topic:
+- 
 Fluid-Elastic Dataset for Kubernetes
 1) Why Fluid
 2) What's Fluid
