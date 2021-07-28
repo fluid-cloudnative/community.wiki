@@ -1,5 +1,5 @@
 ## Community Meeting Minutes
-### 2021/07/14
+### 2021/07/28
 Topic:
 - 
 Optimize pod scheduling through fluid
