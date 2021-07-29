@@ -6,6 +6,8 @@ The Fluid Project holds bi-weekly community online meeting.
 
 **Meeting Link:** [`https://us05web.zoom.us/j/84070287987?pwd=M0UyNmhIREFxZFZGSFBDWlhHY1N2dz09`](https://us05web.zoom.us/j/84070287987?pwd=M0UyNmhIREFxZFZGSFBDWlhHY1N2dz09)
 
+**Meeting Id:** `840 7028 7987`
+
 **Meeting Passcode:** `111111`
 
 **Time:** `19:00 Wednesday，bi-weekly`
