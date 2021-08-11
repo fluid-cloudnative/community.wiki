@@ -1,4 +1,41 @@
 ## Community Meeting Minutes
+### 2021/08/11
+Topic:
+- 
+Introduction of the important functions in Fluid v0.6
+1) Pod scheduling optimization based on data awareness
+2) Enhancement of the dataset manipulation(Automatic resiliency for datasets, Dynamic update of the dataset mount point)
+3) Implementation and enhancement of the cache engine(Implementation of the new dataset cache engine, High availability of the dataset cache engine)
+4) Discussion
+
+Speaker:
+- @顾荣
+
+Attendees:
+- @顾荣
+- @车漾
+- @谢远东
+- @徐之浩
+- @仇伶玮
+- @吕冬冬
+- @cegao
+- @苏锐
+- @陈国旺
+
+Minutes:
+
+1) Pod scheduling optimization based on data awareness
+2) Enhancement of the dataset manipulation(Automatic resiliency for datasets, Dynamic update of the dataset mount point)
+3) Implementation and enhancement of the cache engine(Implementation of the new dataset cache engine, High availability of the dataset cache engine)
+4) Discussion
+
+Attachments:
+- [2021-08-11]()
+
+Video Records:
+
+- [2021-08-11-topic](https://www.youtube.com/watch?v=ngmlK6-PWus)
+
 ### 2021/07/28
 Topic:
 - 
