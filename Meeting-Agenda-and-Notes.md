@@ -30,7 +30,7 @@ Minutes:
 4) Discussion
 
 Attachments:
-- [2021-08-11]()
+- [2021-08-11](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20210728/Fluid20210728.pptx)
 
 Video Records:
 
