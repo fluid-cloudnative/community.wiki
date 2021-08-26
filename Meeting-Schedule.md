@@ -22,6 +22,7 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
+| 2021/08/11 19:00 |@顾荣@徐之浩|@顾荣<br>@车漾<br>@谢远东<br> @徐之浩<br> @仇伶玮<br> @朱唯唯<br> @马浩<br>  @wutong6<br> @周佩洁<br> @陈国旺<br> |Discussion about the design of fuse lazy start and CSI Plugin refactoring|[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20210825)
 | 2021/08/11 19:00 |@顾荣|@顾荣<br>@车漾<br>@谢远东<br> @徐之浩<br> @仇伶玮<br> @吕冬冬<br> @cegao<br>  @苏锐<br> @陈国旺<br> |Introduction of the important functions in Fluid v0.6|[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20210811)
 | 2021/07/28 19:00 |@顾荣@仇伶玮|@顾荣<br>@车漾<br>@谢远东<br> @徐之浩<br> @仇伶玮<br> @吕冬冬<br> @马浩<br>  @L-Shen<br> @陈国旺<br> @李思勉|Optimize pod scheduling through fluid|[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20210728)
 | 2021/07/14 19:00 |@顾荣@车漾|@顾荣<br>@车漾<br>@谢远东<br> @徐之浩<br> @仇伶玮<br> @周佩洁<br> @尹文兵<br> @陈国旺<br> @李思勉|Fluid-Elastic Dataset for Kubernetes|[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20210714)

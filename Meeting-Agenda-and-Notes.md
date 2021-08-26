@@ -1,4 +1,42 @@
 ## Community Meeting Minutes
+### 2021/08/25
+Topic:
+- 
+Discussion about the design of fuse lazy start and CSI Plugin refactoring
+1) Current workflow of the CSI Plugin in Fluid
+2) Design of refactored workflow of the CSI Plugin
+3) Discussion
+
+Speaker:
+- @顾荣
+- @徐之浩
+
+Attendees:
+- @顾荣
+- @车漾
+- @谢远东
+- @徐之浩
+- @仇伶玮
+- @朱唯唯
+- @马浩
+- @wutong6
+- @周佩洁
+- @陈国旺
+
+Minutes:
+
+1) Current workflow of the CSI Plugin in Fluid
+2) Design of refactored workflow of the CSI Plugin
+3) Discussion
+
+Attachments:
+- [2021-08-25](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20210825/Fluid20210825.pdf)
+
+Video Records:
+
+- [2021-08-25-topic](https://www.youtube.com/watch?v=TVARHor35IY)
+
+
 ### 2021/08/11
 Topic:
 - 
