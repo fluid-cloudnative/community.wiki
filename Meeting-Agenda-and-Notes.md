@@ -1,4 +1,45 @@
 ## Community Meeting Minutes
+### 2021/09/08
+Topic:
+- 
+Fluid v0.7.0 Overview
+1) Fluid Theme
+2) v0.7.0 Overview
+3) Feature details and 
+4) System architecture
+5) Discussion
+
+Speaker:
+- @顾荣
+- @车漾
+
+Attendees:
+- @顾荣
+- @车漾
+- @谢远东
+- @徐之浩
+- @仇伶玮
+- @朱唯唯
+- @马浩
+- @吕东东
+- @陈国旺
+- @李思勉
+
+Minutes:
+
+1) Fluid Theme
+2) v0.7.0 Overview
+3) Feature details and 
+4) System architecture
+5) Discussion
+
+Attachments:
+- [2021-08-25](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20210825/Fluid20210825.pdf)
+
+Video Records:
+
+- [2021-08-25-topic](https://www.youtube.com/watch?v=TVARHor35IY)
+
 ### 2021/08/25
 Topic:
 - 
