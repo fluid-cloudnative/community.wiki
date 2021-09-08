@@ -34,11 +34,10 @@ Minutes:
 5) Discussion
 
 Attachments:
-- [2021-08-25](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20210825/Fluid20210825.pdf)
+- [2021-09-08](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20210908/Fluid20210908.pdf)
 
 Video Records:
-
-- [2021-08-25-topic](https://www.youtube.com/watch?v=TVARHor35IY)
+- [2021-09-08-topic](https://www.youtube.com/watch?v=52vYpybiqtU)
 
 ### 2021/08/25
 Topic:
