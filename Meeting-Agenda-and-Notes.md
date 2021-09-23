@@ -1,4 +1,39 @@
 ## Community Meeting Minutes
+
+### 2021/09/23
+Topic:
+- 
+Introduction of Fluid JindoRuntime
+1) Introduction of JindoFS
+2) Implementation and the feature of Fluid JindoRuntime
+3) Cases about Fluid JindoRuntime
+
+Speaker:
+- @顾荣
+- @扬礼
+
+Attendees:
+- @顾荣
+- @车漾
+- @谢远东
+- @徐之浩
+- @扬礼
+- @朱唯唯
+- @吕东东
+- @陈国旺
+
+Minutes:
+
+1) Introduction of JindoFS
+2) Implementation and the feature of Fluid JindoRuntime
+3) Cases about Fluid JindoRuntime
+
+Attachments:
+- [2021-09-23]()
+
+Video Records:
+- [2021-09-23-topic]()
+
 ### 2021/09/08
 Topic:
 - 
