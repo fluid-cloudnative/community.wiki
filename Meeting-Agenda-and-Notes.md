@@ -29,7 +29,7 @@ Minutes:
 3) Cases about Fluid JindoRuntime
 
 Attachments:
-- [2021-09-23](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20210908/Fluid20210923.pptx)
+- [2021-09-23](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20210923/Fluid20210923.pptx)
 
 Video Records:
 - [2021-09-23-topic](https://www.youtube.com/watch?v=E-SC5EoAWS0)
