@@ -32,7 +32,7 @@ Attachments:
 - [2021-09-23]()
 
 Video Records:
-- [2021-09-23-topic]()
+- [2021-09-23-topic](https://www.youtube.com/watch?v=E-SC5EoAWS0)
 
 ### 2021/09/08
 Topic:
