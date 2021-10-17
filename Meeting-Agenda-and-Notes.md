@@ -1,5 +1,29 @@
 ## Community Meeting Minutes
 
+### 2021/10/13
+Topic:
+- 
+Open Discussion about Fluid
+
+Speaker:
+- @顾荣
+
+
+Attendees:
+- @顾荣
+- @扬礼
+- @马浩
+- @徐之浩
+- @陈国旺
+- @仇伶玮
+
+Minutes:
+
+1) Open Discussion about Fluid
+
+Video Records:
+- [2021-10-13-topic](https://www.youtube.com/watch?v=WQv54GvWUiw)
+
 ### 2021/09/23
 Topic:
 - 
