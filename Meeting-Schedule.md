@@ -22,6 +22,7 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
+| 2021/10/13 19:00 |@顾荣|@顾荣<br> @扬礼<br> @马浩<br> @徐之浩<br> @陈国旺<br> @仇伶玮<br> |Open Discussion about Fluid |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20211013)
 | 2021/09/23 19:00 |@顾荣@扬礼|@顾荣<br>@车漾<br>@谢远东<br> @徐之浩<br> @扬礼<br> @朱唯唯<br> @吕东东<br> @陈国旺<br> |Introduction of Fluid JindoRuntime |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20210923)
 | 2021/09/08 19:00 |@顾荣@车漾|@顾荣<br>@车漾<br>@谢远东<br> @徐之浩<br> @仇伶玮<br> @朱唯唯<br> @马浩<br>  @吕东东<br> @陈国旺<br> @李思勉<br> |Fluid v0.7.0 Overview|[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20210908)
 | 2021/08/25 19:00 |@顾荣@徐之浩|@顾荣<br>@车漾<br>@谢远东<br> @徐之浩<br> @仇伶玮<br> @朱唯唯<br> @马浩<br>  @wutong6<br> @周佩洁<br> @陈国旺<br> |Discussion about the design of fuse lazy start and CSI Plugin refactoring|[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20210825)
