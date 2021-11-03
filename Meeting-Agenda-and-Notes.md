@@ -1,5 +1,42 @@
 ## Community Meeting Minutes
 
+### 2021/10/27
+Topic:
+- 
+Plan Discussion for BigData App Integration
+1) Background
+2) Issues about current implementation
+3) Optimization plan
+
+Speaker:
+- @顾荣
+- @仇伶玮
+
+Attendees:
+- @顾荣
+- @仇伶玮
+- @谢远东
+- @徐之浩
+- @扬礼
+- @马浩
+- @黎磊
+- @朱唯唯
+- @陈国旺
+- @umialpha
+- @子凡
+
+Minutes:
+
+1) Background
+2) Issues about current implementation
+3) Optimization plan
+
+Attachments:
+- [2021-10-27](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20211027/Fluid20211027.pptx)
+
+Video Records:
+- [2021-10-27-topic](https://www.youtube.com/watch?v=OUkyocpCRyQ)
+
 ### 2021/10/13
 Topic:
 - 
