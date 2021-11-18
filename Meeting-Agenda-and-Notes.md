@@ -1,5 +1,44 @@
 ## Community Meeting Minutes
 
+### 2021/11/11
+Topic:
+- 
+Add JuiceFSRuntime Engine To Fluid Backend
+1) Introduction to JuiceFS
+2) Design about JuiceFSRuntime
+3) Demo
+4) Future Work
+
+Speaker:
+- @车漾
+- @吕东东
+
+Attendees:
+- @车漾
+- @吕东东
+- @仇伶玮
+- @马浩
+- @扬礼
+- @徐之浩
+- @陈国旺
+- @weiwei
+- @davies
+- @nizifan
+- @Changjian Gao
+
+Minutes:
+
+1) Introduction to JuiceFS
+2) Design about JuiceFSRuntime
+3) Demo
+4) Future Work
+
+Attachments:
+- [2021-11-11](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20211111/Fluid20211111.pptx)
+
+Video Records:
+- [2021-11-11-topic](https://www.youtube.com/watch?v=E1eGcejOjKo)
+
 ### 2021/10/27
 Topic:
 - 
