@@ -1,5 +1,44 @@
 ## Community Meeting Minutes
 
+### 2021/11/25
+Topic:
+- 
+Support Fluid with Serverless
+1) Background and Goals
+2) Design and Implementation
+3) Workflow
+
+Speaker:
+- @顾荣
+- @黎磊
+
+Attendees:
+- @顾荣
+- @黎磊
+- @车漾
+- @马浩
+- @扬礼
+- @仇玲伟
+- @谢远东
+- @徐之浩
+- @陈国旺
+- @weiwei
+- @yaolongliu
+- @nizifan
+
+Minutes:
+
+1) Background and Goals
+2) Design and Implementation
+3) Workflow
+
+Attachments:
+- [2021-11-25](https://docs.google.com/document/d/1og2c33Vz5lwrRp69BPfmgte6nb762Lg4nODPpVkBUAI/edit#heading=h.11qutw29y0l3)
+
+Video Records:
+- [2021-11-25-topic](https://www.youtube.com/watch?v=25KUniwVOiE)
+
+
 ### 2021/11/11
 Topic:
 - 
