@@ -1,5 +1,40 @@
 ## Community Meeting Minutes
 
+### 2021/12/23
+Topic:
+- 
+Discussion about Fluid Agent
+1) Background and goals
+2) Architecture design
+3) Fluid Agent Design
+
+Speaker:
+- @顾荣
+- @徐之浩
+
+Attendees:
+- @顾荣
+- @徐之浩
+- @戴海鹏
+- @扬礼
+- @黎磊
+- @谢远东
+- @吕东东
+- @仇玲伟
+- @陈国旺
+
+Minutes:
+
+1) Background and goals
+2) Architecture design
+3) Fluid Agent Design
+
+Attachments:
+- [2021-12-23](https://docs.google.com/document/d/1a75k6rD_NdSOOfX41YJEdP7UF4yp852KeIHfJq2DeeA)
+
+Video Records:
+- [2021-12-23-topic](https://www.youtube.com/watch?v=f-YtcnmoYFg)
+
 ### 2021/12/09
 Topic:
 - 
