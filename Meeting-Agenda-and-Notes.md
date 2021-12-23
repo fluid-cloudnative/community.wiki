@@ -1,5 +1,34 @@
 ## Community Meeting Minutes
 
+### 2021/12/09
+Topic:
+- 
+Fluid practise in Weibo
+1) Background and Goals
+2) Best practise in Weibo
+
+Speaker:
+- @顾荣
+- @wutong6
+
+Attendees:
+- @顾荣
+- @wutong6
+- @车漾
+- @扬礼
+- @仇玲伟
+- @谢远东
+- @徐之浩
+- @陈国旺
+
+Minutes:
+
+1) Background and Goals
+2) Best practise in Weibo
+
+Video Records:
+- [2021-12-09-topic](https://www.youtube.com/watch?v=f-YtcnmoYFg)
+
 ### 2021/11/25
 Topic:
 - 
