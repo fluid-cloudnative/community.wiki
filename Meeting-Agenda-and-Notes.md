@@ -2,7 +2,8 @@
 
 ### 2022/01/06
 Topic:
-- Practise with AnalyticDB
+- 
+Practise with AnalyticDB
 1) Background
 2) Architecture design
 3) Discussion
