@@ -1,5 +1,40 @@
 ## Community Meeting Minutes
 
+### 2022/01/06
+Topic:
+- Practise with AnalyticDB
+1) Background
+2) Architecture design
+3) Discussion
+
+Speaker:
+- @顾荣
+- @道民
+
+Attendees:
+- @顾荣
+- @道民
+- @车漾
+- @谢远东
+- @nizifan
+- @wanghuilong
+- @张星基
+- @仇玲伟
+- @徐之浩
+- @陈国旺
+
+Minutes:
+
+1) Background
+2) Architecture design
+3) Discussion
+
+Attachments:
+- [2022-01-06](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20220106/Fluid20220106.pdf)
+
+Video Records:
+- [2022-01-06-topic](https://www.youtube.com/watch?v=7R7KSXlT55U)
+
 ### 2021/12/23
 Topic:
 - 
