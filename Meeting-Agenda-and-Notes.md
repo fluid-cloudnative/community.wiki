@@ -1,5 +1,103 @@
 ## Community Meeting Minutes
 
+### 2022/02/16
+Topic:
+- 
+Recent Work on Alluxio Fuse
+1) New features
+2) Stability Improvements
+3) Performance Improvement
+4) Discussion
+
+Speaker:
+- @顾荣
+- @Shawn Sun
+
+Attendees:
+- @顾荣
+- @Shawn Sun
+- @anderson
+- @Bin fan
+- @chenyuquan
+- @cheyang
+- @Ethan Gao
+- @Lei li
+- @Lize
+- @Ma hao
+- @nizifan
+- @yaolongliu
+- @zhipeng.tzp
+- @柴华溢
+- @陈国旺
+- @戴海鹏
+- @李思勉
+- @吕冬冬
+- @宋凌逸
+- @王书麟
+- @谢远东
+- @仇伶玮
+- @徐之浩
+- @杨瑞璋
+- @张晓铮
+
+Minutes:
+
+1) New features
+2) Stability Improvements
+3) Performance Improvement
+4) Discussion
+
+Attachments:
+- [2022-02-16](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20220216/Fluid20220216.pdf)
+
+Video Records:
+- [2022-02-16-topic](https://www.youtube.com/watch?v=AAu7NJ5h_fE)
+
+### 2022/01/20
+Topic:
+- 
+Design Proposal for Fuse Recovery Feature
+1) Background
+2) Architecture design
+3) Workflow design
+4) Feature Demo
+
+Speaker:
+- @顾荣
+- @weiwei
+
+Attendees:
+- @顾荣
+- @weiwei
+- @车漾
+- @glove747
+- @Shuoran Liu
+- @shyodx
+- @xuchun li
+- @yaolongliu
+- @戴海鹏
+- @胡炜财
+- @谢远东
+- @nizifan
+- @张妙成
+- @张星基
+- @仇伶玮
+- @徐之浩
+- @陈国旺
+
+Minutes:
+
+1) Background
+2) Architecture design
+3) Workflow design
+4) Feature Demo
+
+Attachments:
+- [2022-01-20](https://docs.google.com/document/d/1QM6va08FbLr2wE31yZ_rh9-a23yn2oRuV48_M9twaTk/edit?usp=sharing)
+
+Video Records:
+- [2022-01-20-topic](https://www.youtube.com/watch?v=0YUWjJnvbBU)
+
 ### 2022/01/06
 Topic:
 - 
@@ -20,7 +118,7 @@ Attendees:
 - @nizifan
 - @wanghuilong
 - @张星基
-- @仇玲伟
+- @仇伶玮
 - @徐之浩
 - @陈国旺
 
@@ -56,7 +154,7 @@ Attendees:
 - @黎磊
 - @谢远东
 - @吕东东
-- @仇玲伟
+- @仇伶玮
 - @陈国旺
 
 Minutes:
@@ -87,7 +185,7 @@ Attendees:
 - @wutong6
 - @车漾
 - @扬礼
-- @仇玲伟
+- @仇伶玮
 - @谢远东
 - @徐之浩
 - @陈国旺
@@ -118,7 +216,7 @@ Attendees:
 - @车漾
 - @马浩
 - @扬礼
-- @仇玲伟
+- @仇伶玮
 - @谢远东
 - @徐之浩
 - @陈国旺
