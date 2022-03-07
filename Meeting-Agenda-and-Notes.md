@@ -1,5 +1,36 @@
 ## Community Meeting Minutes
 
+### 2022/03/03
+Topic:
+- 
+Fluid 0.7 Release Notes
+1) Release Notes
+2) Discussion
+
+Speaker:
+- @徐之浩
+
+Attendees:
+- @徐之浩
+- @cheyang
+- @Lei Li
+- @miaojianwei
+- @nizifan
+- @weiwei zhu
+- @陈国旺
+- @仇伶玮
+- @眭永熙
+- @扬礼
+- @yaolongliu
+
+Minutes:
+
+1) Release Notes
+2) Discussion
+
+Video Records:
+- [2022-03-03-topic](https://www.youtube.com/watch?v=8gw-cMqrmD4)
+
 ### 2022/02/16
 Topic:
 - 

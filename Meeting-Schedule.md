@@ -22,6 +22,7 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
+| 2021/03/03 19:00 |@徐之浩|@徐之浩<br> @cheyang<br> @Lei Li<br> @miaojianwei<br> @nizifan<br> @weiwei zhu<br> @陈国旺<br> @仇伶玮<br> @眭永熙<br> @扬礼<br> @yaolongliu<br>| Fluid 0.7 Release Notes |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20220303)
 | 2021/02/16 11:00 |@顾荣@Shawn Sun|@顾荣<br> @Shawn Sun<br> @anderson<br> @Bin fan<br> @chenyuquan<br> @cheyang<br> @Ethan Gao<br> @Lei li<br> @Lize<br> @Ma hao<br> @nizifan<br> @yaolongliu<br> @zhipeng.tzp<br> @柴华溢<br> @陈国旺<br> @戴海鹏<br> @李思勉<br> @吕冬冬<br> @宋凌逸<br> @王书麟<br> @谢远东<br> @仇伶玮<br> @徐之浩<br> @杨瑞璋<br> @张晓铮<br>| Recent Work on Alluxio Fuse |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20220216)
 | 2021/01/20 19:00 |@顾荣@weiwei|@顾荣<br>@weiwei <br> @车漾<br> @glove747<br> @Shuoran Liu<br> @shyodx<br> @xuchun li<br> @yaolongliu<br> @仇玲伟<br> @陈国旺<br> @戴海鹏<br> @胡炜财<br> @nizifan<br> @谢远东<br> @张秒成<br> @张星基<br> | Design Proposal for Fuse Recovery Feature |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20220120)
 | 2021/01/06 19:00 |@顾荣@道民|@顾荣<br>@道民 <br> @车漾<br> @谢远东<br> @nizifan<br> @wanghuilong<br> @张星基<br> @徐之浩<br> @仇玲伟<br> @陈国旺 <br> | Practise with AnalyticDB |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20220106)
