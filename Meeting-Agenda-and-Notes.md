@@ -36,7 +36,7 @@ Minutes:
 3) Fluid 0.8 feature plan
 
 Attachments:
-- [2022-03-17](ttps://github.com/fluid-cloudnative/community/wiki/meeting-note/20220317/Fluid20220317.pdf)
+- [2022-03-17](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20220317/Fluid20220317.pdf)
 
 Video Records:
 - [2022-03-17-topic](https://www.youtube.com/watch?v=4oNl5vmwwpw)
