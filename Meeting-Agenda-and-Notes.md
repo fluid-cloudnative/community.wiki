@@ -1,5 +1,46 @@
 ## Community Meeting Minutes
 
+### 2022/03/17
+Topic:
+- 
+Fluid 0.8 Roadmap
+1) Introduction to Fluid
+2) Key capability of Fluid
+3) Fluid 0.8 feature plan
+
+Speaker:
+- @车漾
+- @顾荣
+
+Attendees:
+- @车漾
+- @顾荣
+- @Baolong Mao
+- @chenyuquan
+- @cqm
+- @Haipeng Dai
+- @Huayi Chai
+- @Lei Li
+- @Lize
+- @Ma Hao
+- @smile
+- @yaolongliu
+- @陈国旺
+- @仇伶玮
+- @徐之浩
+
+Minutes:
+
+1) Introduction to Fluid
+2) Key capability of Fluid
+3) Fluid 0.8 feature plan
+
+Attachments:
+- [2022-03-17](ttps://github.com/fluid-cloudnative/community/wiki/meeting-note/20220317/Fluid20220317.pdf)
+
+Video Records:
+- [2022-03-17-topic](https://www.youtube.com/watch?v=4oNl5vmwwpw)
+
 ### 2022/03/03
 Topic:
 - 
