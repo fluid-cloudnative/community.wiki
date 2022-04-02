@@ -1,5 +1,48 @@
 ## Community Meeting Minutes
 
+### 2022/03/31
+Topic:
+- 
+Fluid Practise in Bilibili
+1) Bilibili EasyAI
+2) Alluxio Meets EasyAI
+3) Best Practise
+4) Alluxio Perf
+
+Speaker:
+- @Lei Li
+- @顾荣
+
+Attendees:
+- @Lei Li
+- @顾荣
+- @纪坤宏
+- @林佳南
+- @眭永熙
+- @汪序
+- @王琪玮
+- @chenyuquan
+- @cheyang
+- @cqm
+- @Haipeng Dai
+- @liuke
+- @nizifan
+- @仇伶玮
+- @徐之浩
+
+Minutes:
+
+1) Bilibili EasyAI
+2) Alluxio Meets EasyAI
+3) Best Practise
+4) Alluxio Perf
+
+Attachments:
+- [2022-03-31](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20220331/Fluid20220331.pdf)
+
+Video Records:
+- [2022-03-31-topic](https://www.youtube.com/watch?v=7fiH_CL_HPs)
+
 ### 2022/03/17
 Topic:
 - 
