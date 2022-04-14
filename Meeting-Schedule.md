@@ -22,6 +22,7 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
+| 2022/04/14 19:00 |@熊峰@顾荣|@熊峰<br> @顾荣<br> @Haipeng Dai<br> @Chuangwei Lin<br> @cqm<br> @HuayiChai<br> @J.Z.<br> @Lize Cai<br> @WDE<br> @wenchao<br> @Yuanshun Huang<br> @Yuben Qu<br> @陈国旺<br> @仇伶玮<br> @徐之浩<br> @眭永熙<br> @汪序<br> @沈悦<br> | Fluid practise with OpenYurt |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20220414)
 | 2022/03/31 19:00 |@Lei Li@顾荣|@Lei Li<br> @顾荣<br> @纪坤宏<br> @林佳南<br> @眭永熙<br> @汪序<br> @王琪玮<br> @chenyuquan<br> @cheyang<br> @cqm<br> @Haipeng Dai<br> @liuke<br> @nizifan<br> @仇伶玮<br> @徐之浩<br> | Fluid Practise in Bilibili |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20220331)
 | 2021/03/17 19:00 |@车漾@顾荣|@车漾<br> @顾荣<br> @Baolong Mao<br> @chenyuquan<br> @cqm<br> @Haipeng Dai<br> @Huayi Chai<br> @Lei Li<br> @Lize<br> @Ma Hao<br> @smile<br> @yaolongliu<br> @陈国旺<br> @仇伶玮<br> @徐之浩<br>| Fluid 0.8 Roadmap |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20220317)
 | 2021/03/03 19:00 |@徐之浩|@徐之浩<br> @cheyang<br> @Lei Li<br> @miaojianwei<br> @nizifan<br> @weiwei zhu<br> @陈国旺<br> @仇伶玮<br> @眭永熙<br> @扬礼<br> @yaolongliu<br>| Fluid 0.7 Release Notes |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20220303)

@@ -1,5 +1,46 @@
 ## Community Meeting Minutes
 
+### 2022/04/14
+Topic:
+- 
+Fluid practise with OpenYurt
+1) Introduction to OpenYurt
+2) OpenYurt + Fluid
+3) Discussion
+
+Speaker:
+- @熊峰
+- @顾荣
+
+Attendees:
+- @熊峰
+- @顾荣
+- @Haipeng Dai
+- @Chuangwei Lin
+- @cqm
+- @HuayiChai
+- @J.Z.
+- @Lize Cai
+- @WDE
+- @wenchao
+- @Yuanshun Huang
+- @Yuben Qu
+- @陈国旺
+- @仇伶玮
+- @徐之浩
+- @眭永熙
+- @汪序
+- @沈悦
+
+Minutes:
+
+1) Introduction to OpenYurt
+2) OpenYurt + Fluid
+3) Discussion
+
+Video Records:
+- [2022-04-14-topic](https://www.youtube.com/watch?v=xCr9Ae4t3XY)
+
 ### 2022/03/31
 Topic:
 - 
