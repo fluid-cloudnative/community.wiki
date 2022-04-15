@@ -38,6 +38,9 @@ Minutes:
 2) OpenYurt + Fluid
 3) Discussion
 
+Attachments:
+- [2022-04-14](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20220331/Fluid20220414.pdf)
+
 Video Records:
 - [2022-04-14-topic](https://www.youtube.com/watch?v=xCr9Ae4t3XY)
 
