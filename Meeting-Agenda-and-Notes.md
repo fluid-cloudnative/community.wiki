@@ -363,7 +363,7 @@ Attachments:
 - [2021-12-23](https://docs.google.com/document/d/1a75k6rD_NdSOOfX41YJEdP7UF4yp852KeIHfJq2DeeA)
 
 Video Records:
-- [2021-12-23-topic](https://www.youtube.com/watch?v=f-YtcnmoYFg)
+- [2021-12-23-topic](https://www.youtube.com/watch?v=9A7HG5HuZ1w)
 
 ### 2021/12/09
 Topic:
