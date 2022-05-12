@@ -37,7 +37,7 @@ Minutes:
 3) Discussion
 
 Attachments:
-- [2022-05-12](https://docs.google.com/document/d/1zyNPOEXQEVWjPEk_uh8jmzn4OFJEkS2olRcR2J6OIGw/edit?usp=sharing)
+- [2022-05-12](https://docs.google.com/document/d/1wVHG9Gj117aJNmLQdHYF2dC65fET2ZVntVldQdVC70Q/edit?usp=sharing)
 
 Video Records:
 - [2022-05-12-topic](https://www.youtube.com/watch?v=QpJVHM8i5eQ)
