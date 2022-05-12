@@ -1,5 +1,48 @@
 ## Community Meeting Minutes
 
+### 2022/05/12
+Topic:
+- 
+Fluid Support Serverless Offline Task Lifecycle Management Design and Demonstration
+1) Introduction
+2) Design and Implementation
+3) Discussion
+
+Speaker:
+- @weiwei
+- @顾荣
+
+Attendees:
+- @weiwei
+- @顾荣
+- @晓鹏
+- @chenqiming
+- @HuayiChai
+- @Lize Cai
+- @wenxiaowang
+- @鲍文杰
+- @仇伶玮
+- @Haipeng Dai
+- @李瀚
+- @眭永熙
+- @陈国旺
+- @徐之浩
+- @汪序
+- @王书麟
+
+Minutes:
+
+1) Introduction
+2) Design and Implementation
+3) Discussion
+
+Attachments:
+- [2022-05-12](https://docs.google.com/document/d/1zyNPOEXQEVWjPEk_uh8jmzn4OFJEkS2olRcR2J6OIGw/edit?usp=sharing)
+
+Video Records:
+- [2022-05-12-topic](https://www.youtube.com/watch?v=QpJVHM8i5eQ)
+
+
 ### 2022/04/28
 Topic:
 - 
