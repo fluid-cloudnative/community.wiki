@@ -1,5 +1,44 @@
 ## Community Meeting Minutes
 
+### 2022/05/26
+Topic:
+- 
+A Preliminary Exploration of Fluid Accelerated Big Data Query Framework on Kubernetes
+1) Background technology introduction
+2) Program analysis and discussion
+3) Preliminary designs
+4) Future planning outlook
+
+Speaker:
+- @顾荣
+
+Attendees:
+- @顾荣
+- @cheyang
+- @chenqiming
+- @HuayiChai
+- @yilun.fyl
+- @仇伶玮
+- @眭永熙
+- @陈国旺
+- @徐之浩
+- @汪序
+- @王书麟
+
+Minutes:
+
+1) Background technology introduction
+2) Program analysis and discussion
+3) Preliminary designs
+4) Future planning outlook
+
+Attachments:
+- [2022-05-26](https://docs.google.com/document/d/1wVHG9Gj117aJNmLQdHYF2dC65fET2ZVntVldQdVC70Q/edit?usp=sharing)
+
+Video Records:
+- [2022-05-26-topic](https://www.youtube.com/watch?v=2-aekTiuJVU)
+
+
 ### 2022/05/12
 Topic:
 - 
