@@ -33,7 +33,7 @@ Minutes:
 4) Future planning outlook
 
 Attachments:
-- [2022-05-26](https://docs.google.com/document/d/1wVHG9Gj117aJNmLQdHYF2dC65fET2ZVntVldQdVC70Q/edit?usp=sharing)
+- [2022-05-26](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20220526/Fluid20220526.pptx)
 
 Video Records:
 - [2022-05-26-topic](https://www.youtube.com/watch?v=2-aekTiuJVU)
