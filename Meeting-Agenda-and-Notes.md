@@ -1,5 +1,39 @@
 ## Community Meeting Minutes
 
+### 2022/06/09
+Topic:
+- 
+Fluid: Dataset Abstraction and Elastic Acceleration for Cloud-native Deep Learning Training Jobs
+1) Motivation
+2) Challenges
+3) Fluid: Design and Mechanisms
+4) Evaluation
+5) Contributions and Discussions
+
+Speaker:
+- @顾荣
+
+Attendees:
+- @顾荣
+- @cheyang
+- @Jackie
+- @xingji
+- @仇伶玮
+- @陈国旺
+- @徐之浩
+- @扬礼
+
+Minutes:
+
+1) Motivation
+2) Challenges
+3) Fluid: Design and Mechanisms
+4) Evaluation
+5) Contributions and Discussions
+
+Video Records:
+- [2022-06-09-topic](https://www.youtube.com/watch?v=R31zkXNYoDs)
+
 ### 2022/05/26
 Topic:
 - 
