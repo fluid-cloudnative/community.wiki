@@ -1,4 +1,36 @@
 ## Community Meeting Minutes
+### 2022/06/23
+Topic:
+- 
+Fluid + JindoFSx 4.4.0 New Features Sharing
+1) Introduction of JindoFSx 4.4.0
+2) Fluid + JindoFSx 4.4.0
+3) Discussion
+
+Speaker:
+- @扬礼
+- @顾荣
+
+Attendees:
+- @顾荣
+- @cheyang
+- @徐之浩
+- @刘志强
+- @陈国旺
+- @扬礼
+- @眭永熙
+
+Minutes:
+
+1) Introduction of JindoFSx 4.4.0
+2) Fluid + JindoFSx 4.4.0
+3) Discussion
+
+Video Records:
+- [2022-06-23-topic](https://www.youtube.com/watch?v=3r8SGMgBm7E)
+
+Attachments:
+- [2022-06-23](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20220623/20220623.pptx)
 
 ### 2022/06/09
 Topic:
