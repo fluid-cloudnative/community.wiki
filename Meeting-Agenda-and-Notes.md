@@ -1,4 +1,42 @@
 ## Community Meeting Minutes
+### 2022/08/04
+Topic:
+- 
+How to customize runtime in Fluid
+1) How Fluid works
+2) Lifecycle of dataset and runtime
+3) How to customize runtime
+4) Discussion
+
+Speaker:
+- @weiwei
+- @顾荣
+
+Attendees:
+- @顾荣
+- @cheyang
+- @徐之浩
+- @laoji
+- @陈国旺
+- @zhenghuai
+- @shugang
+- @mayyingchun
+- @wenxiaowang
+
+Minutes:
+
+1) How Fluid works
+2) Lifecycle of dataset and runtime
+3) How to customize runtime
+4) Discussion
+
+Video Records:
+- [2022-08-04-topic](https://www.youtube.com/watch?v=ZvIALiIg6Q8)
+
+Attachments:
+- [2022-08-04](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20220804/20220804.pdf)
+
+
 ### 2022/06/23
 Topic:
 - 
