@@ -1,4 +1,46 @@
 ## Community Meeting Minutes
+
+### 2022/08/25
+Topic:
+- 
+Fluid accelerates Alibaba Cloud ECI
+1) Alibaba Cloud Container Service Product Family
+2) Background of serverless/ECI docking with fluid
+3) Brief introduction of Fluid on ECI
+4) Discussion
+
+Speaker:
+- @景奇
+- @顾荣
+
+Attendees:
+- @顾荣
+- @cheyang
+- @徐之浩
+- @dexter
+- @jingcheng sha
+- @Lei Li
+- @wenxiaowang
+- @wht13
+- @汪序
+- @wenxiaowang
+
+Minutes:
+
+1) Alibaba Cloud Container Service Product Family
+2) Background of serverless/ECI docking with fluid
+3) Brief introduction of Fluid on ECI
+4) Discussion
+
+Video Records:
+- [2022-08-25-topic](https://youtu.be/CwUtlubcnkE)
+
+Attachments:
+- [2022-08-25](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20220825/20220825.pdf)
+
+
+
+
 ### 2022/08/04
 Topic:
 - 
