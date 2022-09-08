@@ -1,4 +1,86 @@
 ## Community Meeting Minutes
+### 2022/09/08
+Topic:
+- 
+Fluid in ML Model Serving
+1) What is SAP AI Core
+2) Challenges in ML Model Serving
+3) Fluid on Model Artifact Caching
+4) Result and Feedback
+
+Speaker:
+- @LIZE CAI
+- @顾荣
+
+Attendees:
+- @顾荣
+- @cheyang
+- @徐之浩
+- @kobe<br>
+- @wangshulin<br>
+- @zhanghaoran<br>
+- @wenxiaowang
+- @ZK<br>
+- @汪序
+- @zyb-xcx<br>
+- @杨瑞璋<br> 
+- @汪序<br> 
+- @陈国旺<br> 
+- @鲍文杰<br> 
+
+Minutes:
+
+1) What is SAP AI Core
+2) Challenges in ML Model Serving
+3) Fluid on Model Artifact Caching
+4) Result and Feedback
+
+Video Records:
+- [2022-09-08-topic](https://youtu.be/EALG1KcCFR8)
+
+Attachments:
+- [2022-09-08](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20220825/20220825.pdf)
+
+### 2022/08/25
+Topic:
+- 
+Fluid accelerates Alibaba Cloud ECI
+1) Alibaba Cloud Container Service Product Family
+2) Background of serverless/ECI docking with fluid
+3) Brief introduction of Fluid on ECI
+4) Discussion
+
+Speaker:
+- @景奇
+- @顾荣
+
+Attendees:
+- @顾荣
+- @cheyang
+- @徐之浩
+- @dexter
+- @jingcheng sha
+- @Lei Li
+- @wenxiaowang
+- @wht13
+- @汪序
+
+Minutes:
+
+1) Alibaba Cloud Container Service Product Family
+2) Background of serverless/ECI docking with fluid
+3) Brief introduction of Fluid on ECI
+4) Discussion
+
+Video Records:
+- [2022-08-25-topic](https://youtu.be/CwUtlubcnkE)
+
+Attachments:
+- [2022-08-25](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20220825/20220825.pdf)
+
+
+
+
 ### 2022/08/04
 Topic:
 - 
