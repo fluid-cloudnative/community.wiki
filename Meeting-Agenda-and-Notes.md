@@ -52,10 +52,10 @@ Fluid accelerates Alibaba Cloud ECI
 
 Speaker:
 - @景奇
-- @顾荣
+- @车漾
 
 Attendees:
-- @顾荣
+- @车漾
 - @cheyang
 - @徐之浩
 - @dexter
