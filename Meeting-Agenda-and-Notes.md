@@ -1,4 +1,38 @@
 ## Community Meeting Minutes
+### 2022/09/29
+Topic:
+- 
+Fluid 0.8 Release Notes
+1) Release Notes
+2) Discussion
+
+Speaker:
+- @顾荣
+
+Attendees:
+- @顾荣
+- @cheyang
+- @840 7028 7987
+- @Joesong
+- @徐之浩
+- @wangshulin<br>
+- @wenxiaowang
+- @汪序
+- @陈国旺<br> 
+- @鲍文杰<br> 
+
+Minutes:
+
+1) Release Notes
+2) Discussion
+
+Video Records:
+- [2022-09-29-topic]()
+
+Attachments:
+- [2022-09-29](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20220908/20220929.pdf)
+
+
 ### 2022/09/08
 Topic:
 - 
@@ -24,7 +58,6 @@ Attendees:
 - @汪序
 - @zyb-xcx<br>
 - @杨瑞璋<br> 
-- @汪序<br> 
 - @陈国旺<br> 
 - @鲍文杰<br> 
 
