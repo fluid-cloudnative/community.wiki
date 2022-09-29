@@ -32,7 +32,6 @@ Video Records:
 Attachments:
 - [2022-09-29](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20220929/20220929.pdf)
 
-
 ### 2022/09/08
 Topic:
 - 
