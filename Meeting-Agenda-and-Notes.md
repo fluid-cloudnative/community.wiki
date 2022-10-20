@@ -1,4 +1,46 @@
 ## Community Meeting Minutes
+### 2022/10/20
+Topic:
+- 
+Fluid 0.9 Roadmap
+1) Brief Introduction
+2) Value Judgments and Strategies
+3) Theme and Plan
+4) Requirements and Product Capability
+
+Speaker:
+- @cheyang
+- @顾荣
+
+Attendees:
+- @顾荣
+- @cheyang
+- @ChenQiming
+- @hongchen
+- @suiyongxi
+- @徐之浩
+- @wenxiaowang
+- @ZhangXiaozhen
+- @仇伶玮
+- @李强林
+- @汪序
+- @陈国旺
+- @鲍文杰
+
+Minutes:
+
+1) Brief Introduction
+2) Value Judgments and Strategies
+3) Theme and Plan
+4) Requirements and Product Capability
+
+Video Records:
+- [2022-10-20-topic](https://www.youtube.com/watch?v=QNiprVAxgoc)
+
+Attachments:
+- [2022-10-20](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20221020/20221020.pdf)
+
+
 ### 2022/09/29
 Topic:
 - 
