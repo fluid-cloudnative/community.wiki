@@ -27,7 +27,7 @@ Minutes:
 2) Discussion
 
 Video Records:
-- [2022-09-29-topic]()
+- [2022-09-29-topic](https://www.youtube.com/watch?v=5hCP8Dq1O30)
 
 Attachments:
 - [2022-09-29](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20220929/20220929.pdf)
