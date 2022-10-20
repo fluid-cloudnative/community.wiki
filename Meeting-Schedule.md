@@ -23,6 +23,8 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
+| 2022/10/20 19:00 |@cheyang @顾荣|@顾荣 @cheyang @ChenQiming @hongchen @suiyongxi @徐之浩 @wenxiaowang @ZhangXiaozhen @仇伶玮 @李强林 @汪序 @陈国旺 @鲍文杰
+ | Fluid 0.9 Roadmap |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20221020)
 | 2022/09/29 19:00 |@顾荣|@顾荣<br>  @cheyang<br> @徐之浩<br> @840 7028 7987<br>  @wangshulin<br>  @wenxiaowang<br>   @Joesong<br>   @汪序<br> @陈国旺<br> @鲍文杰<br> | Fluid 0.8 Release Notes |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20220929)
 | 2022/09/08 19:00 |@LIZE CAI @顾荣|@顾荣<br>  @cheyang<br> @徐之浩<br> @kobe<br>  @wangshulin<br>  @wenxiaowang<br>   @zhanghaoran<br>  @ZK<br> @zyb-xcx<br> @杨瑞璋<br> @汪序<br> @陈国旺<br> @鲍文杰<br> | Fluid in ML Model Serving |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20220908)
 | 2022/08/25 19:00 |@景奇 @顾荣|@顾荣<br>  @cheyang<br> @徐之浩<br> @dexter<br>  @jingcheng sha<br>  @Lei Li<br>  @wenxiaowang<br>   @wht13<br> @汪序<br>  | Fluid accelerates Alibaba Cloud ECI |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20220825)
