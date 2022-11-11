@@ -36,7 +36,7 @@ Video Records:
 - [2022-11-10-topic](https://www.youtube.com/watch?v=XMBVXjIiivY)
 
 Attachments:
-- [2022-10-20](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20221020/20221020.pdf)
+- [2022-11-10](https://docs.google.com/document/d/1ePSC2L2INQgPCr82ryEjGvuVD6RlGX1qHlnG8kR5Ag8/edit)
 
 ### 2022/10/20
 Topic:
