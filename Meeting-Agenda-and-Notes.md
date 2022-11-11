@@ -1,4 +1,43 @@
 ## Community Meeting Minutes
+### 2022/11/10
+Topic:
+- 
+Fluid 0.9 ThinRuntime
+1) Brief Introduction
+2) Design Principle
+3) Demo
+
+Speaker:
+- @cheyang
+- @顾荣
+- @徐之浩
+
+Attendees:
+- @顾荣
+- @cheyang
+- @ChenQiming
+- @hongchen
+- @suiyongxi
+- @徐之浩
+- @wenxiaowang
+- @ZhangXiaozhen
+- @仇伶玮
+- @张晓铮
+- @汪序
+- @陈国旺
+- @鲍文杰
+Minutes:
+
+1) Brief Introduction
+2) Design Principle
+3) Demo
+
+Video Records:
+- [2022-11-10-topic](https://www.youtube.com/watch?v=XMBVXjIiivY)
+
+Attachments:
+- [2022-10-20](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20221020/20221020.pdf)
+
 ### 2022/10/20
 Topic:
 - 
