@@ -23,6 +23,7 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
+| 2022/11/10 19:00 |@cheyang @顾荣 @徐之浩|@顾荣<br> @cheyang<br> @ChenQiming<br> @hongchen<br> @suiyongxi<br> @徐之浩<br> @wenxiaowang<br> @ZhangXiaozhen<br> @仇伶玮<br> @张晓铮<br> @汪序<br> @陈国旺<br> @鲍文杰| Fluid 0.9 ThinRuntime |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20221110)
 | 2022/10/20 19:00 |@cheyang @顾荣|@顾荣<br> @cheyang<br> @ChenQiming<br> @hongchen<br> @suiyongxi<br> @徐之浩<br> @wenxiaowang<br> @ZhangXiaozhen<br> @仇伶玮<br> @李强林<br> @汪序<br> @陈国旺<br> @鲍文杰| Fluid 0.9 Roadmap |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20221020)
 | 2022/09/29 19:00 |@顾荣|@顾荣<br>  @cheyang<br> @徐之浩<br> @840 7028 7987<br>  @wangshulin<br>  @wenxiaowang<br>   @Joesong<br>   @汪序<br> @陈国旺<br> @鲍文杰<br> | Fluid 0.8 Release Notes |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20220929)
 | 2022/09/08 19:00 |@LIZE CAI @顾荣|@顾荣<br>  @cheyang<br> @徐之浩<br> @kobe<br>  @wangshulin<br>  @wenxiaowang<br>   @zhanghaoran<br>  @ZK<br> @zyb-xcx<br> @杨瑞璋<br> @汪序<br> @陈国旺<br> @鲍文杰<br> | Fluid in ML Model Serving |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20220908)
