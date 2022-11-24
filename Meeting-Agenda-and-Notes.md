@@ -1,4 +1,46 @@
 ## Community Meeting Minutes
+
+### 2022/11/24
+Topic:
+- 
+Data Set Operation Reconstruction Design
+1) Background Introduction
+2) Existing Problems
+3) Architecture Planning
+4) Detailed Design
+
+Speaker:
+- @cheyang
+- @顾荣
+- @仇伶玮
+
+Attendees:
+- @顾荣
+- @cheyang
+- @ChenQiming
+- @frank
+- @Ma Hao
+- @徐之浩
+- @wenxiaowang
+- @ZhangXiaozhen
+- @仇伶玮
+- @汪序
+- @陈国旺
+- @鲍文杰
+
+Minutes:
+
+1) Background Introduction
+2) Existing Problems
+3) Architecture Planning
+4) Detailed Design
+
+Video Records:
+- [2022-11-24-topic](https://youtu.be/atqfs9gfrmY)
+
+Attachments:
+- [2022-11-24](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20221124/20221124.pdf)
+
 ### 2022/11/10
 Topic:
 - 
@@ -26,6 +68,7 @@ Attendees:
 - @汪序
 - @陈国旺
 - @鲍文杰
+
 Minutes:
 
 1) Brief Introduction
