@@ -1,5 +1,42 @@
 ## Community Meeting Minutes
 
+### 2022/12/08
+Topic:
+- 
+Cross Namespace Dataset Sharing
+1) Background Introduction
+2) Design Principles
+3) Detailed Design
+4) Demo
+
+Speaker:
+- @顾荣
+
+Attendees:
+- @顾荣
+- @cheyang
+- @ChenQiming
+- @Ma Hao
+- @徐之浩
+- @wenxiaowang
+- @ZhangXiaozhen
+- @仇伶玮
+- @陈国旺
+- @鲍文杰
+
+Minutes:
+
+1) Background Introduction
+2) Design Principles
+3) Detailed Design
+4) Demo
+
+Video Records:
+- [2022-12-08-topic](https://www.youtube.com/watch?v=9LLZXtNEUYc)
+
+Attachments:
+- [2022-11-24](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20221124/20221124.pdf)
+
 ### 2022/11/24
 Topic:
 - 
