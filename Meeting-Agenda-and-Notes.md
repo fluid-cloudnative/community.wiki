@@ -1,5 +1,42 @@
 ## Community Meeting Minutes
 
+### 2022/12/22
+Topic:
+- 
+Alloxio 2.9 new feature Sharing
+1) Background Introduction
+2) Page Cache
+3) Metadata Cache
+4) Fuse
+
+Speaker:
+- @Shawn Sun
+
+Attendees:
+- @顾荣
+- @cheyang
+- @ChenQiming
+- @徐之浩
+- @wenxiaowang
+- @ZhangXiaozhen
+- @仇伶玮
+- @陈国旺
+- @鲍文杰
+
+Minutes:
+
+1) Background Introduction
+2) Page Cache
+3) Metadata Cache
+4) Fuse
+
+Video Records:
+- [2022-12-22-topic](https://www.youtube.com/watch?v=hBm2MU3up48)
+
+Attachments:
+- [2022-12-22](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20221222/20221222.pdf)
+
+
 ### 2022/12/08
 Topic:
 - 
