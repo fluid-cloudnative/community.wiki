@@ -23,6 +23,7 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
+| 2022/12/22 10:00 |@Shawn Sun|@顾荣<br> @cheyang<br> @ChenQiming<br> @徐之浩<br> @wenxiaowang<br> @ZhangXiaozhen<br> @仇伶玮<br>  @陈国旺<br> @鲍文杰| Alloxio 2.9 new feature Sharing |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20221222)
 | 2022/12/08 19:00 |@顾荣|@顾荣<br> @cheyang<br> @ChenQiming<br> @Ma Hao<br> @徐之浩<br> @wenxiaowang<br> @ZhangXiaozhen<br> @仇伶玮<br>  @陈国旺<br> @鲍文杰| Fluid supports the design principle and specific implementation of cross Namespace dataset sharing |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20221208)
 | 2022/11/24 19:00 |@cheyang @顾荣 @仇伶玮|@顾荣<br> @cheyang<br> @ChenQiming<br> @frank<br> @Ma Hao<br> @徐之浩<br> @wenxiaowang<br> @ZhangXiaozhen<br> @仇伶玮<br> @汪序<br> @陈国旺<br> @鲍文杰| Data Set Operation Reconstruction Design |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20221124)
 | 2022/11/10 19:00 |@cheyang @顾荣 @徐之浩|@顾荣<br> @cheyang<br> @ChenQiming<br> @hongchen<br> @suiyongxi<br> @徐之浩<br> @wenxiaowang<br> @ZhangXiaozhen<br> @仇伶玮<br> @张晓铮<br> @汪序<br> @陈国旺<br> @鲍文杰| Fluid 0.9 ThinRuntime |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20221110)
