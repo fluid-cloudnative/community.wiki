@@ -1,5 +1,41 @@
 ## Community Meeting Minutes
 
+### 2023/01/12
+Topic:
+- 
+JundoRuntime Performance Optimization
+1) Background Introduction
+2) Page Cache
+3) Metadata Cache
+4) Fuse
+
+Speaker:
+- @frank
+
+Attendees:
+- @顾荣
+- @cheyang
+- @ChenQiming
+- @徐之浩
+- @wenxiaowang
+- @陈国旺
+- @鲍文杰
+- @Lize
+- @王书麟
+
+Minutes:
+
+1) Background Introduction
+2) Page Cache
+3) Metadata Cache
+4) Fuse
+
+Video Records:
+- [2023-01-12-topic](https://www.youtube.com/watch?v=hBm2MU3up48)
+
+Attachments:
+- [2023-01-12](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20230112/20230112.pdf)
+
 ### 2022/12/22
 Topic:
 - 
