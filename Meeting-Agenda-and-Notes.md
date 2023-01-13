@@ -3,11 +3,10 @@
 ### 2023/01/12
 Topic:
 - 
-JundoRuntime Performance Optimization
-1) Background Introduction
-2) Page Cache
-3) Metadata Cache
-4) Fuse
+Fluid JindoRuntime New Feature Sharing
+1) JindoRuntime supports PVC mounting
+2) JindoRuntime performance optimization
+3) JindoFSx 5.0 Planning
 
 Speaker:
 - @frank
@@ -25,10 +24,9 @@ Attendees:
 
 Minutes:
 
-1) Background Introduction
-2) Page Cache
-3) Metadata Cache
-4) Fuse
+1) JindoRuntime supports PVC mounting
+2) JindoRuntime performance optimization
+3) JindoFSx 5.0 Planning
 
 Video Records:
 - [2023-01-12-topic](https://youtu.be/Lg99osJDw4o)
