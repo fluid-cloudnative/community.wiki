@@ -31,7 +31,7 @@ Minutes:
 4) Fuse
 
 Video Records:
-- [2023-01-12-topic](https://www.youtube.com/watch?v=hBm2MU3up48)
+- [2023-01-12-topic](https://youtu.be/Lg99osJDw4o)
 
 Attachments:
 - [2023-01-12](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20230112/20230112.pdf)
