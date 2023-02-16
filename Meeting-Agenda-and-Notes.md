@@ -1,5 +1,40 @@
 ## Community Meeting Minutes
 
+### 2023/02/16
+Topic:
+- 
+The framework design of Fluid to Accelerate the big data query on the cloud
+1) Background Introduction
+2) Requirement Analysis
+3) DataTable Design
+4) Future Planning
+
+Speaker:
+- @顾荣
+
+Attendees:
+- @顾荣
+- @cheyang
+- @仇伶玮
+- @徐之浩
+- @wenxiaowang
+- @陈国旺
+- @鲍文杰
+- @王书麟
+
+Minutes:
+
+1) Background Introduction
+2) Requirement Analysis
+3) DataTable Design
+4) Future Planning
+
+Video Records:
+- [2023-02-16-topic](https://youtu.be/rKCyJz4sPpc)
+
+Attachments:
+- [2023-02-16](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20230216/20230216.pdf)
+
 ### 2023/01/12
 Topic:
 - 

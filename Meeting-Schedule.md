@@ -23,6 +23,7 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
+| 2023/02/16 19:00 |@顾荣|@顾荣<br> @cheyang<br> @仇伶玮<br> @徐之浩<br> @wenxiaowang<br> @陈国旺<br> @鲍文杰<br> @王书麟| The Framework Design of Fluid to Accelerate the Big Data Query on the Cloud |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20230216)
 | 2023/01/12 19:00 |@frank|@顾荣<br> @cheyang<br> @ChenQiming<br> @徐之浩<br> @wenxiaowang<br> @陈国旺<br> @鲍文杰<br> @Lize <br> @王书麟| Fluid  JindoRuntime New Feature Sharing |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20230112)
 | 2022/12/22 10:00 |@Shawn Sun|@顾荣<br> @cheyang<br> @ChenQiming<br> @徐之浩<br> @wenxiaowang<br> @ZhangXiaozhen<br> @仇伶玮<br>  @陈国旺<br> @鲍文杰| Alloxio 2.9 new feature Sharing |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20221222)
 | 2022/12/08 19:00 |@顾荣|@顾荣<br> @cheyang<br> @ChenQiming<br> @Ma Hao<br> @徐之浩<br> @wenxiaowang<br> @ZhangXiaozhen<br> @仇伶玮<br>  @陈国旺<br> @鲍文杰| Fluid supports the design principle and specific implementation of cross Namespace dataset sharing |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20221208)
