@@ -1,5 +1,47 @@
 ## Community Meeting Minutes
 
+### 2023/03/02
+
+Topic:
+
+- Fluid DataMigrate Supports Data Migration Design
+
+1) Background Introduction
+2) Key design and implementation
+3) Demo
+
+Speaker:
+
+- @weiwei
+
+Attendees:
+
+- @顾荣
+- @cheyang
+- @仇伶玮
+- @weiwei
+- @徐之浩
+- @wenxiaowang
+- @鲍文杰
+- @王书麟
+- @zhangxiaozheng
+- @fsl
+- @zhangxingji
+
+Minutes:
+
+1) Background Introduction
+2) Key design and implementation
+3) Demo
+
+Video Records:
+
+- [2023-03-02-topic](https://www.youtube.com/watch?v=s-wVrkYZipU)
+
+Attachments:
+
+- [2023-03-02](https://docs.google.com/document/d/1oA2B8Hl0FrIX-QJnGwleA30IhEZVJignMA4vJtP_is8/edit)
+
 ### 2023/02/16
 Topic:
 - 
