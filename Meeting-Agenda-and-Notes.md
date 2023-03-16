@@ -1,9 +1,41 @@
 ## Community Meeting Minutes
 
-### 2023/03/02
-
+### 2023/03/16
 Topic:
+- 
+Take Presto as an example to introduce Fluid DataTable
+1) Background Introduction
+2) Conceptual Design
+3) Use Example
+4) Conclusion
 
+Speaker:
+- @wenxiaowang
+- @顾荣
+
+Attendees:
+- @顾荣
+- @Ma Hao
+- @wenxiaowang
+- @仇伶玮
+- @鲍文杰
+
+Minutes:
+
+1) Background Introduction
+2) Conceptual Design
+3) Use Example
+4) Conclusion
+
+Video Records:
+- [2022-12-08-topic](https://www.youtube.com/watch?v=jNPJaFSIjNk)
+
+Attachments:
+- [2022-12-08](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20230316/20230316.pdf)
+
+
+### 2023/03/02
+Topic:
 - Fluid DataMigrate Supports Data Migration Design
 
 1) Background Introduction
