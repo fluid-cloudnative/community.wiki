@@ -1,5 +1,38 @@
 ## Community Meeting Minutes
 
+### 2023/05/26
+Topic:
+- 
+An Introduction to Fluid EFCRuntime
+1) Introduction to EFC
+2) Introduction to EFCRuntime
+3) How to use EFCRuntime
+
+Speaker:
+- @展逸
+
+Attendees:
+- @车漾
+- @徐之浩
+- @陈启明
+- @wenxiaowang
+- @鲍文杰
+- @王书麟
+- @Changwei Ge
+- @薛圣杰
+
+Minutes:
+
+1) Introduction to EFC
+2) Introduction to EFCRuntime
+3) How to use EFCRuntime
+
+Video Records:
+- [2023-05-25-topic](https://www.youtube.com/watch?v=8r-cNcJQDXI)
+
+Attachments:
+- [2023-05-25](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20230525/20230525.pdf)
+
 ### 2023/03/16
 Topic:
 - 
@@ -28,11 +61,10 @@ Minutes:
 4) Conclusion
 
 Video Records:
-- [2022-12-08-topic](https://www.youtube.com/watch?v=jNPJaFSIjNk)
+- [2023-03-16-topic](https://www.youtube.com/watch?v=jNPJaFSIjNk)
 
 Attachments:
-- [2022-12-08](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20230316/20230316.pdf)
-
+- [2023-03-16](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20230316/20230316.pdf)
 
 ### 2023/03/02
 Topic:

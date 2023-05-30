@@ -23,6 +23,7 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
+| 2023/05/25 19:00 |@展逸|@车漾<br>  @徐之浩<br> @wenxiaowang<br> @鲍文杰<br>  @陈启明<br> @王书麟<br> @Changwei Ge<br> @薛圣杰| An Introduction to Fluid EFCRuntime |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20230525)
 | 2023/03/16 19:00 |@wenxiaowang @顾荣|@顾荣<br>  @仇伶玮<br> @wenxiaowang<br> @鲍文杰<br>  @Ma Hao| Take Presto as an example to introduce Fluid DataTable |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20230316)
 | 2023/03/02 19:00 |@weiwei @顾荣|@顾荣<br> @cheyang<br> @weiwei<br> @仇伶玮<br> @徐之浩<br> @wenxiaowang<br> @鲍文杰<br> @王书麟<br> @zhangxiaozheng <br> @fsl<br> @zhangxingji| Fluid DataMigrate Supports Data Migration Design |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20230302)
 | 2023/02/16 19:00 |@顾荣|@顾荣<br> @cheyang<br> @仇伶玮<br> @徐之浩<br> @wenxiaowang<br> @陈国旺<br> @鲍文杰<br> @王书麟| The Framework Design of Fluid to Accelerate the Big Data Query on the Cloud |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20230216)
