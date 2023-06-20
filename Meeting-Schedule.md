@@ -2,19 +2,13 @@
 
 The Fluid Project holds bi-weekly community online meeting.
 
-**Meeting Application:** [Zoom](https://us05web.zoom.us/j/84070287987?pwd=M0UyNmhIREFxZFZGSFBDWlhHY1N2dz09)
+For meeting information, please join DingTalk group.
 
-**Meeting Link:** [`https://us05web.zoom.us/j/84070287987?pwd=M0UyNmhIREFxZFZGSFBDWlhHY1N2dz09`](https://us05web.zoom.us/j/84070287987?pwd=M0UyNmhIREFxZFZGSFBDWlhHY1N2dz09)
+**Meeting Application:** [DingTalk](https://www.dingtalk.com/en)
 
-**Meeting Id:** `840 7028 7987`
+**DingTalk Group Id:** `32850151`
 
-**Meeting Passcode:** `111111`
-
-**Time:** `19:00 Wednesday，bi-weekly`
-
-**Time zone:** `Beijing, Shanghai`
-
-**Language:** `Simplified Chinese`
+**DingTalk Group Link:** [`https://qr.dingtalk.com/action/joingroup`](https://qr.dingtalk.com/action/joingroup?code=v1,k1,pwc5bayuwCb8QJQp5tjlOvvu+XK4GNfomlsxj3fUzFw=&_dt_no_comment=1&origin=11)
 
 If you want to add your proposed agenda items, demo or feature requests, please click [here](https://docs.google.com/document/d/1RMMzvlkGz7INSGDMZqZlXzipEN8ga2xuMCZvPYoTOPo/edit?usp=sharing).
 
@@ -23,6 +17,7 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
+| 2023/06/20 11:10 |@顾荣|@车漾<br> @徐之浩<br> @wenxiaowang<br> @鲍文杰<br> @陈启明<br> @王书麟<br> @张晓铮<br> @刘志强<br> @仇伶玮<br> @竺皓| An Introduction to Fluid-0.9 |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20230620)
 | 2023/05/25 19:00 |@展逸|@车漾<br>  @徐之浩<br> @wenxiaowang<br> @鲍文杰<br>  @陈启明<br> @王书麟<br> @Changwei Ge<br> @薛圣杰| An Introduction to Fluid EFCRuntime |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20230525)
 | 2023/03/16 19:00 |@wenxiaowang @顾荣|@顾荣<br>  @仇伶玮<br> @wenxiaowang<br> @鲍文杰<br>  @Ma Hao| Take Presto as an example to introduce Fluid DataTable |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20230316)
 | 2023/03/02 19:00 |@weiwei @顾荣|@顾荣<br> @cheyang<br> @weiwei<br> @仇伶玮<br> @徐之浩<br> @wenxiaowang<br> @鲍文杰<br> @王书麟<br> @zhangxiaozheng <br> @fsl<br> @zhangxingji| Fluid DataMigrate Supports Data Migration Design |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20230302)

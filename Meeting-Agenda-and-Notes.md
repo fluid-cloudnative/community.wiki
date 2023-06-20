@@ -1,6 +1,47 @@
 ## Community Meeting Minutes
 
-### 2023/05/26
+### 2023/06/20
+Topic:
+- 
+An Introduction to Fluid-0.9
+1) Introduction to Fluid-0.9
+2) Introduction to ThinRuntime
+3) Data Sharing across Namespace
+4) Introduction to EFCRuntime
+5) Others
+
+
+Speaker:
+- @顾荣
+
+Attendees:
+- @车漾
+- @徐之浩
+- @陈启明
+- @wenxiaowang
+- @鲍文杰
+- @王书麟
+- @张晓铮
+- @刘志强
+- @仇伶玮
+- @竺皓
+
+Minutes:
+
+An Introduction to Fluid-0.9
+1) Introduction to Fluid-0.9
+2) Introduction to ThinRuntime
+3) Data Sharing across Namespace
+4) Introduction to EFCRuntime
+5) Others
+
+Video Records:
+- [2023-06-20-topic](https://www.youtube.com/watch?v=tXnIZnPgUtY)
+
+Attachments:
+- [2023-06-20](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20230620/20230620.pdf)
+
+### 2023/05/25
 Topic:
 - 
 An Introduction to Fluid EFCRuntime
@@ -68,7 +109,8 @@ Attachments:
 
 ### 2023/03/02
 Topic:
-- Fluid DataMigrate Supports Data Migration Design
+- 
+Fluid DataMigrate Supports Data Migration Design
 
 1) Background Introduction
 2) Key design and implementation
