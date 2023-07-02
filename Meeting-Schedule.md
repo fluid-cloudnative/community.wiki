@@ -2,9 +2,17 @@
 
 The Fluid Project holds bi-weekly community online meeting.
 
-For meeting information, please join DingTalk group.
-
 **Meeting Application:** [DingTalk](https://www.dingtalk.com/en)
+
+**Meeting Id:** `841 900 67896`
+
+**Time:** `16:30 Thursday，bi-weekly`
+
+**Time zone:** `Beijing, Shanghai`
+
+**Language:** `Simplified Chinese`
+
+For more information, please join DingTalk group.
 
 **DingTalk Group Id:** `32850151`
 
