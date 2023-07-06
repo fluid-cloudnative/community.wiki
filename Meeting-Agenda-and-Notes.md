@@ -1,5 +1,39 @@
 ## Community Meeting Minutes
 
+### 2023/07/06
+Topic:
+- 
+Fluid 1.0.0 Development Plan
+1) Fluid 1.0.0 Development Goals
+2) Fluid 1.0.0 Development Theme
+3) Fluid 1.0.0 Development Plan
+4) Fluid 1.0.0 Development Requirements
+
+Speaker:
+- @车漾
+
+Attendees:
+- @顾荣
+- @wenxiaowang
+- @陈启明
+- @张晓铮
+- @刘志强
+- @weiwei
+
+Minutes:
+
+Fluid 1.0.0 Development Plan
+1) Fluid 1.0.0 Development Goals
+2) Fluid 1.0.0 Development Theme
+3) Fluid 1.0.0 Development Plan
+4) Fluid 1.0.0 Development Requirements
+
+Video Records:
+- [2023-06-20-topic](https://www.youtube.com/watch?v=Y0PNO1YtJrw)
+
+Attachments:
+- [2023-06-20](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20230706/20230706.pdf)
+
 ### 2023/06/20
 Topic:
 - 

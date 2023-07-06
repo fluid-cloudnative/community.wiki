@@ -25,6 +25,7 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
+| 2023/07/06 16:30 |@车漾|@顾荣<br> @wenxiaowang<br> @张晓铮<br> @刘志强<br> @weiwei<br>| Fluid 1.0.0 Development Plan |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20230706)
 | 2023/06/20 11:10 |@顾荣|@车漾<br> @徐之浩<br> @wenxiaowang<br> @鲍文杰<br> @陈启明<br> @王书麟<br> @张晓铮<br> @刘志强<br> @仇伶玮<br> @竺皓| An Introduction to Fluid-0.9 |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20230620)
 | 2023/05/25 19:00 |@展逸|@车漾<br>  @徐之浩<br> @wenxiaowang<br> @鲍文杰<br>  @陈启明<br> @王书麟<br> @Changwei Ge<br> @薛圣杰| An Introduction to Fluid EFCRuntime |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20230525)
 | 2023/03/16 19:00 |@wenxiaowang @顾荣|@顾荣<br>  @仇伶玮<br> @wenxiaowang<br> @鲍文杰<br>  @Ma Hao| Take Presto as an example to introduce Fluid DataTable |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20230316)
