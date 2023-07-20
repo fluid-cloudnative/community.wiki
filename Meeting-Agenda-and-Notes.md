@@ -1,5 +1,49 @@
 ## Community Meeting Minutes
 
+### 2023/07/20
+Topic:
+- 
+Design of DataProcess operations and DataFlow
+1) Overview
+2) Design principles
+3) API design
+4) Architecture design
+5) Component workflow
+
+Speaker:
+- @徐之浩
+
+Attendees:
+- @顾荣
+- @wenxiaowang
+- @张晓铮
+- @刘志强
+- @weiwei
+- @车漾
+- @鲍文杰
+- @陈启明
+- @李国玉
+- @王书麟
+- @顾树威
+- @王兴瑞
+- @胡安
+- @石丁
+
+Minutes:
+
+Design of DataProcess operations and DataFlow
+1) Overview
+2) Design principles
+3) API design
+4) Architecture design
+5) Component workflow
+
+Video Records:
+- [2023-07-20-topic](https://www.youtube.com/watch?v=YwxxG0VGpyE)
+
+Attachments:
+- [2023-07-20](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20230720/20230720.pdf)
+
 ### 2023/07/06
 Topic:
 - 
@@ -29,10 +73,10 @@ Fluid 1.0.0 Development Plan
 4) Fluid 1.0.0 Development Requirements
 
 Video Records:
-- [2023-06-20-topic](https://www.youtube.com/watch?v=Y0PNO1YtJrw)
+- [2023-07-06-topic](https://www.youtube.com/watch?v=Y0PNO1YtJrw)
 
 Attachments:
-- [2023-06-20](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20230706/20230706.pdf)
+- [2023-07-06](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20230706/20230706.pdf)
 
 ### 2023/06/20
 Topic:
