@@ -1,5 +1,45 @@
 ## Community Meeting Minutes
 
+### 2023/08/01
+Topic:
+- 
+Work Sharing on Elastic Cache Capacity Configuration Research
+1) Introduction
+2) Design of Cuki
+3) Concurrency Control in Cuki
+4) Cache Capacity Online Tuning Using Cuki
+5) Evaluation
+
+Speaker:
+- @顾荣
+
+Attendees:
+- @车漾
+- @徐之浩
+- @王问骁
+- @张晓铮
+- @刘志强
+- @鲍文杰
+- @陈启明
+- @李先发
+- @王书麟
+- @王成龙
+
+Minutes:
+
+Work Sharing on Elastic Cache Capacity Configuration Research
+1) Introduction
+2) Design of Cuki
+3) Concurrency Control in Cuki
+4) Cache Capacity Online Tuning Using Cuki
+5) Evaluation
+
+Video Records:
+- [2023-08-01-topic](https://www.youtube.com/watch?v=VGxkMJYnek4)
+
+Attachments:
+- [2023-08-01](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20230801/20230801.pdf)
+
 ### 2023/07/20
 Topic:
 - 
