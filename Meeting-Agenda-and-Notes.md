@@ -1,5 +1,43 @@
 ## Community Meeting Minutes
 
+### 2023/08/17
+Topic:
+- 
+Development Process and Demo for Fluid ThinRuntime
+1) Introduction
+2) Write parameter parsing script
+3) Create FUSE container image
+4) Develop and deploy ThinRuntimeProfile for MiniIO
+5) Demo
+
+Speaker:
+- @王书麟
+
+Attendees:
+- @顾荣
+- @徐之浩
+- @王问骁
+- @张晓铮
+- @鲍文杰
+- @陈启明
+- @吴世明
+
+
+Minutes:
+
+Development Process and Demo for Fluid ThinRuntime
+1) Introduction
+2) Write parameter parsing script
+3) Create FUSE container image
+4) Develop and deploy ThinRuntimeProfile for MiniIO
+5) Demo
+
+Video Records:
+- [2023-08-17-topic](https://youtu.be/lad-CK_mJZ0)
+
+Attachments:
+- [2023-08-17](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20230817/20230817.pdf)
+
 ### 2023/08/01
 Topic:
 - 
