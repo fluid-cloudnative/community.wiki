@@ -1,5 +1,44 @@
 ## Community Meeting Minutes
 
+### 2023/08/31
+Topic:
+- 
+Practical Application of Cloud Native Storage CubeFS and Fluid
+1) Introduction to Fluid
+2) Introduction to CubeFS
+3) Demo
+
+Speaker:
+- @龚名威
+
+Attendees:
+- @顾荣
+- @宋凌逸
+- @李宇航
+- @刘非凡
+- @鲍文杰
+- @陈启明
+- @李翰
+- @王书麟
+- @张晓铮
+- @王问骁
+- @Freesia昼河猫
+- @WilliamGong
+
+
+Minutes:
+
+Practical Application of Cloud Native Storage CubeFS and Fluid
+1) Introduction to Fluid
+2) Introduction to CubeFS
+3) Demo
+
+Video Records:
+- [2023-08-31-topic](https://youtu.be/SVOasN-Fhgc)
+
+Attachments:
+- [2023-08-31](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20230831/20230831.pdf)
+
 ### 2023/08/17
 Topic:
 - 

@@ -25,6 +25,7 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
+| 2023/08/31 16:30 |@龚名威|@顾荣<br> @宋凌逸<br> @李宇航<br> @刘非凡<br> @鲍文杰<br> @陈启明<br> @李翰<br> @王书麟<br> @张晓铮<br> @王问骁<br> @Freesia昼河猫<br> @WilliamGong| Practical Application of Cloud Native Storage CubeFS and Fluid |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20230831)
 | 2023/08/17 16:30 |@王书麟|@顾荣<br> @徐之浩<br> @王问骁<br> @张晓铮<br> @鲍文杰<br> @陈启明<br> @吴世明| Development Process and Demo for Fluid ThinRuntime |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20230817)
 | 2023/08/01 16:30 |@顾荣|@车漾<br> @徐之浩<br> @王问骁<br> @张晓铮<br> @刘志强<br> @鲍文杰<br> @陈启明<br> @李先发<br> @王书麟<br> @王成龙| Work Sharing on Elastic Cache Capacity Configuration Research |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20230801)
 | 2023/07/20 16:00 |@徐之浩|@顾荣<br> @wenxiaowang<br> @张晓铮<br> @刘志强<br> @weiwei<br> @车漾<br> @鲍文杰<br> @陈启明<br> @李国玉<br> @王书麟<br> @顾树威<br> @王兴瑞<br> @胡安<br> @石丁| Design of DataProcess operations and DataFlow |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20230720)
