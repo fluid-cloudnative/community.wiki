@@ -1,5 +1,58 @@
 ## Community Meeting Minutes
 
+### 2023/09/14
+Topic:
+- 
+Fluid's Practice Case Sharing on Xiaomi's Machine Learning Platform
+1) Background
+2) Technology selection: Serverless containers in hybrid cloud
+3) Technical challenges of using serverless containers in a hybrid cloud
+4) Solution: ACK Fluid opens up data access in hybrid cloud
+5) Procedure
+6) Result benefits
+7) Outlook for the future
+
+Speaker:
+- @何逸凡
+
+Attendees:
+- @顾荣
+- @徐之浩
+- @宋凌逸
+- @李宇航
+- @刘非凡
+- @鲍文杰
+- @陈启明
+- @李翰
+- @张晓铮
+- @王问骁
+- @echo
+- @张哲宇
+- @吴牧辞
+- @仇伶玮
+- @Little-Prince
+- @lucx
+- @竺皓
+- @陆地浅水鱼
+
+
+Minutes:
+
+Fluid's Practice Case Sharing on Xiaomi's Machine Learning Platform
+1) Background
+2) Technology selection: Serverless containers in hybrid cloud
+3) Technical challenges of using serverless containers in a hybrid cloud
+4) Solution: ACK Fluid opens up data access in hybrid cloud
+5) Procedure
+6) Result benefits
+7) Outlook for the future
+
+Video Records:
+- [2023-09-14-topic](https://youtu.be/tfCz_iYwTgc)
+
+Attachments:
+- [2023-09-14](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20230914/20230914.pdf)
+
 ### 2023/08/31
 Topic:
 - 
