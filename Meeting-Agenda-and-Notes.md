@@ -1,5 +1,47 @@
 ## Community Meeting Minutes
 
+### 2023/10/19
+Topic:
+- 
+Application Practice of Fluid on Huawei NAIE Training Platform
+1) Scene
+2) Demand
+3) Reason for choosing Fluid
+4) NAIE Integrated Fluid Data Cache Architecture Diagram
+5) NAIE tuning for large number of small file scenarios
+6) Business effectiveness
+7) Outlook for the future
+
+Speaker:
+- @吴世明
+
+Attendees:
+- @顾荣
+- @徐之浩
+- @王书麟
+- @陈启明
+- @张晓铮
+- @王问骁
+- @鲍文杰
+- @杨东
+- @黄旭
+- @别路
+- @陆地浅水鱼
+- @刘克
+- @高云
+
+
+Minutes:
+
+Application Practice of Fluid on Huawei NAIE Training Platform
+1) Scene
+2) Demand
+3) Reason for choosing Fluid
+4) NAIE Integrated Fluid Data Cache Architecture Diagram
+5) NAIE tuning for large number of small file scenarios
+6) Business effectiveness
+7) Outlook for the future
+
 ### 2023/09/14
 Topic:
 - 
