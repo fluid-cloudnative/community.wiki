@@ -25,6 +25,7 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
+| 2023/11/09 16:30 |@曹野|@顾荣<br> @车漾<br> @徐之浩<br> @张晓铮<br> @鲍文杰<br> @陈启明<br> @王问骁<br> @Changwei Ge<br> @杨嘉奇<br> @石丁<br> @刘志强| Vineyard Runtime Design |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20231109)
 | 2023/10/19 16:30 |@吴世明|@顾荣<br> @徐之浩<br> @王书麟<br> @鲍文杰<br> @陈启明<br>  @张晓铮<br> @王问骁<br> @杨东<br> @黄旭<br> @别路<<br> @陆地浅水鱼<br> @刘克<br> @高云| Application Practice of Fluid on Huawei NAIE Training Platform |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20231019)
 | 2023/09/14 16:30 |@何逸凡|@顾荣<br> @徐之浩<br> @宋凌逸<br> @李宇航<br> @刘非凡<br> @鲍文杰<br> @陈启明<br> @李翰<br>  @张晓铮<br> @王问骁<br> @echo<br> @张哲宇<br> @吴牧辞<br> @仇伶玮<br> @Little-Prince<br> @lucx<br> @竺皓<br> @陆地浅水鱼| Fluid's practice case sharing on Xiaomi's machine learning platform |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20230914)
 | 2023/08/31 16:30 |@龚名威|@顾荣<br> @宋凌逸<br> @李宇航<br> @刘非凡<br> @鲍文杰<br> @陈启明<br> @李翰<br> @王书麟<br> @张晓铮<br> @王问骁<br> @Freesia昼河猫<br> @WilliamGong| Practical Application of Cloud Native Storage CubeFS and Fluid |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20230831)

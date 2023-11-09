@@ -1,5 +1,41 @@
 ## Community Meeting Minutes
 
+### 2023/11/09
+Topic:
+- 
+Vineyard Runtime Design
+1) Background
+2) Integrate with fluid
+
+Speaker:
+- @曹野
+
+Attendees:
+- @顾荣
+- @车漾
+- @徐之浩
+- @张晓铮
+- @鲍文杰
+- @陈启明
+- @王问骁
+- @Changwei Ge
+- @杨嘉奇
+- @石丁
+- @刘志强
+
+
+Minutes:
+
+Vineyard Runtime Design
+1) Background
+2) Integrate with fluid
+
+Video Records:
+- [2023-11-09-topic](https://youtu.be/0pyTo0tPyro)
+
+Attachments:
+- [2023-11-09](https://github.com/fluid-cloudnative/fluid/issues/3528)
+
 ### 2023/10/19
 Topic:
 - 
