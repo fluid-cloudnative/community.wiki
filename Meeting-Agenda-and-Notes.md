@@ -1,5 +1,42 @@
 ## Community Meeting Minutes
 
+### 2023/12/14
+Topic:
+- 
+Fluid Cache Design
+1) cache replicas adaptive adjustment 
+2) application soft affinity mechanism
+
+Speaker:
+- @顾荣
+
+Attendees:
+- @顾荣
+- @车漾
+- @刘志强
+- @张晓铮
+- @鲍文杰
+- @陈启明
+- @王问骁
+- @李宇航
+- @黄旭
+- @汪序
+- @王书麟
+- @李思勉
+- @代镇聪
+- @吴牧然
+
+
+Minutes:
+
+Fluid Cache Design
+1) cache replicas adaptive adjustment 
+2) application soft affinity mechanism
+
+Video Records:
+- [2023-12-14-topic](https://youtu.be/K5v_bOqY1Xs)
+
+
 ### 2023/11/09
 Topic:
 - 
