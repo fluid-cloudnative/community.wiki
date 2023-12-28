@@ -25,6 +25,7 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
+| 2023/12/28 16:30 | @顾荣 | @顾荣<br/>@安培<br/>@徐之浩<br/> @张晓铮<br/> @鲍文杰<br/> @陈启明<br/> @王问骁<br/> @李宇航<br/>@黄旭<br/>@汪序<br/>@王书麟<br/> @李思勉 | Fluid ThinRuntime supports GlusterFS | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20231228) |
 | 2023/12/14 17:00 | @顾荣 | @顾荣<br/> @车漾<br/> @刘志强<br/> @张晓铮<br/> @鲍文杰<br/> @陈启明<br/> @王问骁<br/> @李宇航<br/>@黄旭<br/>@汪序<br/>@王书麟<br/> @李思勉<br/> @代镇聪<br/> @吴牧然 | Fluid Cache Design | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20231214) |
 | 2023/11/09 16:30 |@曹野|@顾荣<br> @车漾<br> @徐之浩<br> @张晓铮<br> @鲍文杰<br> @陈启明<br> @王问骁<br> @Changwei Ge<br> @杨嘉奇<br> @石丁<br> @刘志强| Vineyard Runtime Design |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20231109)|
 | 2023/10/19 16:30 |@吴世明|@顾荣<br> @徐之浩<br> @王书麟<br> @鲍文杰<br> @陈启明<br>  @张晓铮<br> @王问骁<br> @杨东<br> @黄旭<br> @别路<<br> @陆地浅水鱼<br> @刘克<br> @高云| Application Practice of Fluid on Huawei NAIE Training Platform |[Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20231019)|

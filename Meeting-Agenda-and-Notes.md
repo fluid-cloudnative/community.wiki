@@ -1,5 +1,41 @@
 ## Community Meeting Minutes
 
+### 2023/12/28
+Topic:
+- 
+Fluid ThinRuntime supports GlusterFS
+1) Introduction to Fluid
+2) Introduction to GlusterFS
+3) Demo
+
+Speaker:
+- @安培
+
+Attendees:
+- @顾荣
+- @安培
+- @许之浩
+- @张晓铮
+- @鲍文杰
+- @陈启明
+- @王问骁
+- @李宇航
+- @黄旭
+- @汪序
+- @王书麟
+- @李思勉
+
+
+Minutes:
+
+Fluid ThinRuntime supports GlusterFS
+1) Introduction to Fluid
+2) Introduction to GlusterFS
+3) Demo
+
+Video Records:
+- [2023-12-28-topic](https://youtu.be/3sXYhSf5zmw)
+
 ### 2023/12/14
 Topic:
 - 
