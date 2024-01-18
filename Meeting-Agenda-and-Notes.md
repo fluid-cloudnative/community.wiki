@@ -1,5 +1,37 @@
 ## Community Meeting Minutes
 
+### 2024/01/18
+Topic:
+- 
+Use vineyard to accelerate kubeflow pipelines in the fluid platform
+1) Introduction to Vineyard
+2) Demo
+
+Speaker:
+- @曹野
+
+Attendees:
+- @车漾
+- @曹野
+- @刘志强
+- @许之浩
+- @张晓铮
+- @鲍文杰
+- @王问骁
+- @汪序
+- @何涛
+- @赵汉宇
+
+
+Minutes:
+
+Use vineyard to accelerate kubeflow pipelines in the fluid platform
+1) Introduction to Vineyard
+2) Demo
+
+Video Records:
+- [2024-01-18-topic](https://youtu.be/VT6FMxY3TA0)
+
 ### 2023/12/28
 Topic:
 - 
