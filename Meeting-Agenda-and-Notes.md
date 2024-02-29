@@ -1,6 +1,47 @@
 ## Community Meeting Minutes
 
+### 2024/02/29
+
+Topic:
+
+- Fluid+JindoCache based practice for accelerating large model training
+
+1) Introduction to Background
+2) Introduction to the efficient cache scheduling acceleration system
+
+Speaker:
+
+- @求索
+
+Attendees:
+
+- @顾荣
+- @车漾
+- @求索
+- @许之浩
+- @姜浩
+- @张晓铮
+- @鲍文杰
+- @王问骁
+- @汪序
+- @金志敏
+- @fangke
+- @田子杰
+
+
+Minutes:
+
+Fluid+JindoCache based practice for accelerating large model training
+
+1) Introduction to Background
+2) Introduction to the efficient cache scheduling acceleration system
+
+Video Records:
+
+- [2024-02-29-topic](https://youtu.be/9kmQEED37P8)
+
 ### 2024/01/18
+
 Topic:
 - 
 Use vineyard to accelerate kubeflow pipelines in the fluid platform
