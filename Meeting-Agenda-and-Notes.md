@@ -1,5 +1,52 @@
 ## Community Meeting Minutes
 
+### 2024/03/14
+
+Topic:
+
+- How to use Fluid in Kubeflow Pipelines
+
+1) Introduction to Background
+2) Introducing how to use Fluid in Kubeflow Pipelines
+3) Demo
+
+Speaker:
+
+- @张晓铮
+
+Attendees:
+
+- @顾荣
+- @车漾
+- @普渡
+- @许之浩
+- @刘志强
+- @姜浩
+- @张晓铮
+- @鲍文杰
+- @王问骁
+- @汪序
+- @夏志刚
+- @Lee
+- @姚坤
+- @阿宇
+- @扬礼
+- @刘栗荣
+- @陈启明
+
+
+Minutes:
+
+How to use Fluid in Kubeflow Pipelines
+
+1) Introduction to Background
+2) Introducing how to use Fluid in Kubeflow Pipelines
+3) Demo
+
+Video Records:
+
+- [2024-03-14-topic](https://youtu.be/EZrzGEUcLp4)
+
 ### 2024/02/29
 
 Topic:

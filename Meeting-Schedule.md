@@ -25,6 +25,7 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
+| 2024/03/14 16:30 | @张晓铮 | @顾荣<br/>@车漾<br/>@徐之浩<br/>@张晓铮<br/>@刘志强<br/>@普渡<br/> @姜浩<br/> @鲍文杰<br/> @Lee<br/> @扬礼<br/> @汪序<br/>@夏志刚<br/>@刘栗荣<br/>@姚坤<br/>@陈启明<br/>@王问骁<br/> @阿宇 | How to use Fluid in Kubeflow Pipelines | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20240314) |
 | 2024/02/29 17:00 | @求索 | @顾荣<br/>@车漾<br/>@求索<br/>@徐之浩<br/> @姜浩<br/> @鲍文杰<br/> @张晓铮<br/> @王问骁<br/> @汪序<br/>@金志敏<br/>@fangke<br/> @田子杰 | Fluid+JindoCache based practice for accelerating large model training | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20240229) |
 | 2024/01/18 17:00 | @曹野 | @车漾<br/>@曹野<br/>@徐之浩<br/> @刘志强<br/> @鲍文杰<br/> @张晓铮<br/> @王问骁<br/> @汪序<br/>@何涛<br/> @赵汉宇 | Use vineyard to accelerate kubeflow pipelines in the fluid platform | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20240118) |
 | 2023/12/28 16:30 | @安培 | @顾荣<br/>@安培<br/>@徐之浩<br/> @张晓铮<br/> @鲍文杰<br/> @陈启明<br/> @王问骁<br/> @李宇航<br/>@黄旭<br/>@汪序<br/>@王书麟<br/> @李思勉 | Fluid ThinRuntime supports GlusterFS | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20231228) |
