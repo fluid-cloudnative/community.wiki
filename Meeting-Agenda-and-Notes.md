@@ -1,5 +1,55 @@
 ## Community Meeting Minutes
 
+### 2024/03/28
+
+Topic:
+
+- Practice of accelerating large model deployment based on Fluid+KServe
+
+1) Introduction to Background
+2) Introducing how to accelerate large model deployment based on Fluid+KServe
+
+Speaker:
+
+- @蔡礼泽
+
+Attendees:
+
+- @顾荣
+- @车漾
+- @蔡礼泽
+- @许之浩
+- @仇伶玮
+- @普渡
+- @吴牧然
+- @张晓铮
+- @鲍文杰
+- @王问骁
+- @汪序
+- @Lize
+- @琦彦
+- @顾静
+- @代镇聪
+- @杨瑞璋
+- @刘栗荣
+- @陈启明
+- @黄旭
+- @李思勉
+- @刘非凡
+- @李宇航
+
+
+Minutes:
+
+Practice of accelerating large model deployment based on Fluid+KServe
+
+1) Introduction to Background
+2) Introducing how to accelerate large model deployment based on Fluid+KServe
+
+Video Records:
+
+- [2024-03-28-topic](https://youtu.be/qi6kUpclTco)
+
 ### 2024/03/14
 
 Topic:
