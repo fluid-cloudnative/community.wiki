@@ -1,5 +1,46 @@
 ## Community Meeting Minutes
 
+### 2024/06/04
+
+Topic:
+
+- Introduction to the new features of Fluid v1.0
+
+Speaker:
+
+- @顾荣
+
+Attendees:
+
+- @顾荣
+- @车漾
+- @吴江鹏
+- @许之浩
+- @徐进
+- @刘志强
+- @吴牧然
+- @张晓铮
+- @鲍文杰
+- @王问骁
+- @陈鹏奇
+- @路超
+- @李翰
+- @李思勉
+- @杨瑞璋
+- @田子杰
+- @陈启明
+- @刘非凡
+- @李宇航
+
+
+Minutes:
+
+Introduction to the new features of Fluid v1.0
+
+Video Records:
+
+- [2024-06-04-topic](https://youtu.be/xcWc-JfUeXk)
+
 ### 2024/03/28
 
 Topic:
