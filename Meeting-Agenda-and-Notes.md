@@ -41,6 +41,10 @@ Video Records:
 
 - [2024-06-04-topic](https://youtu.be/xcWc-JfUeXk)
 
+Attachments:
+
+- [2024-06-04](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20240604/20240604.pdf)
+
 ### 2024/03/28
 
 Topic:
