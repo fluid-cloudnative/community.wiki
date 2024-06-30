@@ -1,5 +1,43 @@
 ## Community Meeting Minutes
 
+### 2024/06/18
+
+Topic:
+
+- Fluid 1.1 Planning
+
+Speaker:
+
+- @车漾
+
+Attendees:
+
+- @车漾
+- @顾荣
+- @wtz
+- @吴江鹏
+- @徐进
+- @刘非凡
+- @陈鹏奇
+- @钱磊
+- @李宇航
+- @徐之浩
+- @曹野
+- @刘志强
+
+
+Minutes:
+
+Fluid 1.1 Planning
+
+Video Records:
+
+- [2024-06-18-topic](https://youtu.be/fHczevWknvg)
+
+Attachments:
+
+- [2024-06-18](https://github.com/fluid-cloudnative/community/wiki/meeting-note/20240618/20240618.pdf)
+
 ### 2024/06/04
 
 Topic:
