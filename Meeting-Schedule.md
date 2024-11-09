@@ -25,6 +25,11 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
+| 2024/11/05 16:30 | @范捷惟 | @范捷惟<br>@刘非凡<br>@曹一凡<br>@基国鼎<br>@吴世明<br>@悟鹏<br>@顾荣<br>@陈鹏奇<br>@吴江鹏<br>@杨诚<br>@徐进<br>@尘漾<br>@于淼<br>@张磊Steven<br>@信闲<br>@谷嘉乐<br>@陈开<br>@竺皓 | Fluid's Practice and Discussion on Cloud Product Acceleration for Large Model Caching |  |
+| 2024/10/15 16:30 | @陶宇宸 | @刘非凡<br>@陶宇宸<br>@顾荣<br>@陈鹏奇<br>@吴江鹏<br>@车漾<br>@玖宇<br>@东伟<br>@徐之浩<br>@基国鼎 | Application Practice of Fluid in the Quantitative Investment Research Cloud Platform of Jukuan Company |  |
+| 2024/09/24 16:30 | @苗西南 | @苗西南<br>@顾荣<br>@车漾<br>@刘非凡 | Fluid Progress Report Feature Design Sharing |  |
+| 2024/08/06 16:30 | @张文彬 | @张文彬<br>@顾荣<br>@车漾<br>@刘非凡<br>@刘志强 | Research and Sharing on Fluid's Dynamic Scaling Capabilities |  |
+| 2024/07/02 16:30 | @朱健 | @刘非凡<br>@顾荣<br>@朱健<br>@刘志强<br>@车漾<br>@张晓铮<br>@吴江鹏<br>@陈鹏奇<br>@田双坤<br>@蔡靖<br>@徐进<br>@谢乘胜<br>@喵算<br>@庄宇<br>@徐之浩<br>@wawlian | Fluid Collaborates with OCM to Create a Multi-Cluster AI Application Distribution Technology Solution Sharing |  |
 | 2024/06/18 16:30 | @车漾 | @车漾<br>@顾荣<br/>@吴江鹏<br/>@许之浩<br/>@徐进<br/>@刘志强<br/>@钱磊<br/>@刘非凡<br/>@李宇航<br/>@陈鹏奇<br/>@wtz<br/>@曹野 | Fluid 1.1 Planning | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20240618) |
 | 2024/06/04 16:00 | @顾荣 | @顾荣<br>@车漾<br/>@吴江鹏<br/>@许之浩<br/>@徐进<br/>@刘志强<br/>@吴牧然<br/>@张晓铮<br/>@鲍文杰<br/>@王问骁<br/>@陈鹏奇<br/>@路超<br/>@李翰<br/>@李思勉<br/>@杨瑞璋<br/>@田子杰<br/>@陈启明<br/>@刘非凡<br/>@李宇航 | Introduction to the new features of Fluid v1.0 | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20240604) |
 | 2024/03/14 16:30 | @张晓铮 | @顾荣<br/>@车漾<br/>@徐之浩<br/>@张晓铮<br/>@刘志强<br/>@普渡<br/> @姜浩<br/> @鲍文杰<br/> @Lee<br/> @扬礼<br/> @汪序<br/>@夏志刚<br/>@刘栗荣<br/>@姚坤<br/>@陈启明<br/>@王问骁<br/> @阿宇 | How to use Fluid in Kubeflow Pipelines | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20240314) |

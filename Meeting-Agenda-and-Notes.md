@@ -1,4 +1,154 @@
 ## Community Meeting Minutes
+### 2024/11/05
+
+Topic:
+
+- Fluid's Practice and Discussion on Cloud Product Acceleration for Large Model Caching
+
+Speaker:
+
+- @范捷惟
+
+Attendees:
+
+- @范捷惟
+- @刘非凡
+- @曹一凡
+- @基国鼎
+- @吴世明
+- @悟鹏
+- @顾荣
+- @陈鹏奇
+- @吴江鹏
+- @杨诚
+- @徐进
+- @尘漾
+- @于淼
+- @张磊Steven
+- @信闲
+- @谷嘉乐
+- @陈开
+- @竺皓
+
+Minutes:
+
+Fluid's Practice and Discussion on Cloud Product Acceleration for Large Model Caching
+
+Video Records:
+
+- [2024-11-05-topic](https://youtu.be/_v1U6HcTg-M)
+
+### 2024/10/15
+
+Topic:
+
+- Application Practice of Fluid in the Quantitative Investment Research Cloud Platform of Jukuan Company
+
+Speaker:
+
+- @陶宇宸
+
+Attendees:
+
+- @刘非凡
+- @陶宇宸
+- @顾荣
+- @陈鹏奇
+- @吴江鹏
+- @车漾
+- @玖宇
+- @东伟
+- @徐之浩
+- @基国鼎
+
+Minutes:
+
+Application Practice of Fluid in the Quantitative Investment Research Cloud Platform of Jukuan Company
+
+Video Records:
+
+- [2024-10-15-topic](https://youtu.be/outeVGFkdOg)
+
+### 2024/09/24
+
+Topic:
+
+- Fluid Progress Report Feature Design Sharing
+
+Speaker:
+
+- @苗西南
+
+Attendees:
+
+- @苗西南
+- @顾荣
+- @车漾
+- @刘非凡
+
+Minutes:
+
+Fluid Progress Report Feature Design Sharing
+
+### 2024/08/06
+
+Topic:
+
+- Research and Sharing on Fluid's Dynamic Scaling Capabilities
+
+Speaker:
+
+- @张文彬
+
+Attendees:
+
+- @张文彬
+- @顾荣
+- @车漾
+- @刘非凡
+- @刘志强
+
+
+Minutes:
+
+Research and Sharing on Fluid's Dynamic Scaling Capabilities
+
+Video Records:
+
+- [2024-08-06-topic](https://youtu.be/yapHHi1xdn4)
+
+### 2024/07/02
+
+Topic:
+
+- Fluid Collaborates with OCM to Create a Multi-Cluster AI Application Distribution Technology Solution Sharing
+
+Speaker:
+
+- @朱健
+
+Attendees:
+
+- @刘非凡
+- @顾荣
+- @朱健
+- @刘志强
+- @车漾
+- @张晓铮
+- @吴江鹏
+- @陈鹏奇
+- @田双坤
+- @蔡靖
+- @徐进
+- @谢乘胜
+- @喵算
+- @庄宇
+- @徐之浩
+- @wawlian
+
+Minutes:
+
+Fluid Collaborates with OCM to Create a Multi-Cluster AI Application Distribution Technology Solution Sharing
 
 ### 2024/06/18
 
