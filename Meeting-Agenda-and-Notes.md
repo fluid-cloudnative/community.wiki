@@ -1,4 +1,34 @@
 ## Community Meeting Minutes
+### 2024/11/19
+
+Topic:
+
+- Fluid Introduces Openkruise for the Practice of Caching Runtime Scaling and Shrinking
+
+Speaker:
+
+- @张文彬
+
+Attendees:
+
+- @张文彬
+- @徐进
+- @陈鹏奇
+- @吴江鹏
+- @顾荣
+- @刘非凡
+- @信闲
+- @基国鼎
+- @孙嘉森
+
+Minutes:
+
+Fluid Introduces Openkruise for the Practice of Caching Runtime Scaling and Shrinking
+
+Video Records:
+
+- [2024-11-19-topic](https://youtu.be/TDxfawQEPD0)
+
 ### 2024/11/05
 
 Topic:
