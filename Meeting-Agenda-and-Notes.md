@@ -1,4 +1,37 @@
 ## Community Meeting Minutes
+
+### 2024/12/11
+
+Topic:
+
+- The Application Practice of Fluid on Alibaba Cloud PAI-DSW
+
+Speaker:
+
+- @高慧玲(玲汐)
+- @鸣世
+
+Attendees:
+
+- -@陈鹏奇
+- -@徐进
+- -@刘非凡
+- -@顾荣
+- -@吴江鹏
+- -@曹一凡
+- -@liugaosheng
+- -@信闲
+- -@车漾
+- -@基国鼎
+
+Minutes:
+
+The Application Practice of Fluid on Alibaba Cloud PAI-DSW
+
+Video Records:
+
+- [2024-12-11-topic](https://youtu.be/NXcz95d7MyY)
+
 ### 2024/11/19
 
 Topic:

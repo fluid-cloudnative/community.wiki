@@ -25,6 +25,7 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
+| 2024/12/11 15:30 | @高慧玲(玲汐) @鸣世 | @高慧玲(玲汐)<br>@鸣世<br>@陈鹏奇<br>@徐进<br>@刘非凡<br>@顾荣<br>@吴江鹏<br>@曹一凡<br>@liugaosheng<br>@信闲<br>@车漾<br>@基国鼎 | The Application Practice of Fluid on Alibaba Cloud PAI-DSW | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20241211) |
 | 2024/11/19 16:30 | @张文彬 | @张文彬<br>@徐进<br>@陈鹏奇<br>@吴江鹏<br>@顾荣<br>@刘非凡<br>@信闲<br>@基国鼎<br>@孙嘉森 | Fluid Introduces Openkruise for the Practice of Caching Runtime Scaling and Shrinking | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20241119) |
 | 2024/11/05 16:30 | @范捷惟 | @范捷惟<br>@刘非凡<br>@曹一凡<br>@基国鼎<br>@吴世明<br>@悟鹏<br>@顾荣<br>@陈鹏奇<br>@吴江鹏<br>@杨诚<br>@徐进<br>@尘漾<br>@于淼<br>@张磊Steven<br>@信闲<br>@谷嘉乐<br>@陈开<br>@竺皓 | Fluid's Practice and Discussion on Cloud Product Acceleration for Large Model Caching | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20241105) |
 | 2024/10/15 16:30 | @陶宇宸 | @刘非凡<br>@陶宇宸<br>@顾荣<br>@陈鹏奇<br>@吴江鹏<br>@车漾<br>@玖宇<br>@东伟<br>@徐之浩<br>@基国鼎 | Application Practice of Fluid in the Quantitative Investment Research Cloud Platform of Jukuan Company | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20241015) |
