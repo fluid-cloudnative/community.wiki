@@ -1,5 +1,39 @@
 ## Community Meeting Minutes
 
+### 2025/01/22
+
+Topic:
+
+- Design and Discussion on the Universal CacheRuntime Mechanism of Fluid
+
+Speaker:
+
+- @玖宇
+
+Attendees:
+
+- @刘非凡
+- @顾荣
+- @陈鹏奇
+- @基国鼎
+- @王问骁
+- @悟鹏
+- @榕生
+- @曹一凡
+- @车漾
+- @吴江鹏
+- @徐进
+- @谢佳辉
+- @徐之浩
+
+Minutes:
+
+Design and Discussion on the Universal CacheRuntime Mechanism of Fluid
+
+Video Records:
+
+- [2025-01-22-topic](https://youtu.be/2Y545yER6Js)
+
 ### 2024/12/11
 
 Topic:
@@ -13,16 +47,16 @@ Speaker:
 
 Attendees:
 
-- -@陈鹏奇
-- -@徐进
-- -@刘非凡
-- -@顾荣
-- -@吴江鹏
-- -@曹一凡
-- -@liugaosheng
-- -@信闲
-- -@车漾
-- -@基国鼎
+- @陈鹏奇
+- @徐进
+- @刘非凡
+- @顾荣
+- @吴江鹏
+- @曹一凡
+- @liugaosheng
+- @信闲
+- @车漾
+- @基国鼎
 
 Minutes:
 
