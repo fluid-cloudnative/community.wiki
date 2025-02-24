@@ -1,5 +1,41 @@
 ## Community Meeting Minutes
 
+### 2025/02/24
+
+Topic:
+
+- Fluid collaborates with OCM to share a multi-cluster AI application distribution solution
+
+Speaker:
+
+- @朱健
+
+Attendees:
+
+- @刘非凡  
+- @selamatlion  
+- @朱健  
+- @顾荣  
+- @双红(罗小仁)  
+- @徐进  
+- @littleguy  
+- @陈鹏奇  
+- @鲍文杰  
+- @半夏  
+- @张晓铮  
+- @王问骁  
+- @陈启明  
+- @吴江鹏  
+- @Edward
+
+Minutes:
+
+Fluid collaborates with OCM to share a multi-cluster AI application distribution solution
+
+Video Records:
+
+- [2025-02-24-topic](https://youtu.be/Q4qRo5399Ik)
+
 ### 2025/01/22
 
 Topic:
