@@ -1,5 +1,37 @@
 ## Community Meeting Minutes
 
+### 2025/03/20
+
+Topic:
+
+- Analysis of Fluid's FUSE Idle-Time Auto-Upgrade Feature
+
+Speaker:
+
+- @玖宇
+
+Attendees:
+
+- @玖宇  
+- @刘非凡  
+- @陈阳雪  
+- @陈鹏奇  
+- @顾荣  
+- @车漾  
+- @吴江鹏  
+- @徐之浩  
+- @徐进  
+- @张文淮  
+- @李寒
+
+Minutes:
+
+Analysis of Fluid's FUSE Idle-Time Auto-Upgrade Feature
+
+Video Records:
+
+- [2025-03-20-topic](https://youtu.be/MGrN2XnmgyU)
+
 ### 2025/02/24
 
 Topic:
