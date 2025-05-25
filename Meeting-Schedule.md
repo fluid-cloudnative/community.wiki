@@ -6,7 +6,7 @@ The Fluid Project holds bi-weekly community online meeting.
 
 **Meeting Id:** `841 900 67896`
 
-**Time:** `16:30 Wednesday，bi-weekly`
+**Time:** `16:45 Wednesday，bi-weekly`
 
 **Time zone:** `Beijing, Shanghai`
 
