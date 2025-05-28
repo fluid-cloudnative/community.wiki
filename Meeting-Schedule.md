@@ -25,6 +25,7 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
+| 2025/05/28 16:45 | @玖宇<br>@车漾 | @玖宇<br>@车漾<br>@徐之浩<br>@张磊Steven<br>@顾荣<br>@刘非凡<br>@基国鼎<br>@徐恺睿<br>@苗西南<br>@姚仁杰<br>@徐进<br>@吴江鹏 | Fluid Open Source Community Progress Update | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20250528) |
 | 2025/03/20 16:30 | @玖宇 | @玖宇<br>@刘非凡<br>@陈阳雪<br>@陈鹏奇<br>@顾荣<br>@车漾<br>@吴江鹏<br>@徐之浩<br>@徐进<br>@张文淮<br>@李寒 | Analysis of Fluid's FUSE Idle-Time Auto-Upgrade Feature | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20250320) |
 | 2025/02/24 16:30 | @朱健 | @刘非凡<br>@selamatlion<br>@朱健<br>@顾荣<br>@双红(罗小仁)<br>@徐进<br>@littleguy<br>@陈鹏奇<br>@鲍文杰<br>@半夏<br>@张晓铮<br>@王问骁<br>@陈启明<br>@吴江鹏<br>@Edward | Fluid collaborates with OCM to share a multi-cluster AI application distribution solution | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20250224) |
 | 2025/01/22 16:00 | @玖宇 | @玖宇<br>@刘非凡<br>@顾荣<br>@陈鹏奇<br>@基国鼎<br>@王问骁<br>@悟鹏<br>@榕生<br>@曹一凡<br>@车漾<br>@吴江鹏<br>@徐进<br>@谢佳辉<br>@徐之浩 | Design and Discussion on the Universal CacheRuntime Mechanism of Fluid | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20250122) |
