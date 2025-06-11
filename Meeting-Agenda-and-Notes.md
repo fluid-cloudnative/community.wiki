@@ -1,5 +1,37 @@
 ## Community Meeting Minutes
 
+### 2025/06/11
+
+Topic:
+
+- Fluid Open Source Community Progress Update
+
+Speaker:
+
+- @车漾
+
+Attendees:
+
+- @车漾
+- @徐之浩
+- @顾荣
+- @基国鼎
+- @徐恺睿
+- @苗西南
+- @吴韦浩
+- @徐进
+- @吴江鹏
+- @陈鹏奇
+- @我也不知道
+
+Minutes:
+
+Fluid Open Source Community Progress Update
+
+Video Records:
+
+- [2025-06-11-topic](https://youtu.be/t6-bnQJo2O4?si=yi1-gA_Nth2O-hVx)
+
 ### 2025/05/28
 
 Topic:
@@ -14,7 +46,7 @@ Speaker:
 Attendees:
 
 - @玖宇  
-- @车漾 
+- @车漾
 - @徐之浩
 - @张磊Steven
 - @顾荣  
