@@ -25,6 +25,7 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
+| 2025/06/26 15:30 | @顾荣 | @车漾<br>@顾荣<br>@郭雄锋<br>@基国鼎<br>@徐恺睿<br>@苗西南<br>@姚仁杰<br>@吴韦浩<br>@吴江鹏 | Fluid Open Source Community Progress Update | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20250626) |
 | 2025/06/11 12:30 | @车漾 | @车漾<br>@徐之浩<br>@顾荣<br>@基国鼎<br>@徐恺睿<br>@苗西南<br>@吴韦浩<br>@徐进<br>@吴江鹏<br>@陈鹏奇<br>@我也不知道 | Fluid Open Source Community Progress Update | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20250611) |
 | 2025/05/28 16:45 | @玖宇<br>@车漾 | @玖宇<br>@车漾<br>@徐之浩<br>@张磊Steven<br>@顾荣<br>@刘非凡<br>@基国鼎<br>@徐恺睿<br>@苗西南<br>@姚仁杰<br>@徐进<br>@吴江鹏 | Fluid Open Source Community Progress Update | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20250528) |
 | 2025/03/20 16:30 | @玖宇 | @玖宇<br>@刘非凡<br>@陈阳雪<br>@陈鹏奇<br>@顾荣<br>@车漾<br>@吴江鹏<br>@徐之浩<br>@徐进<br>@张文淮<br>@李寒 | Analysis of Fluid's FUSE Idle-Time Auto-Upgrade Feature | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20250320) |
