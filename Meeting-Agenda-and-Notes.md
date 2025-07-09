@@ -1,5 +1,45 @@
 ## Community Meeting Minutes
 
+### 2025/07/09
+
+Topic:
+
+- [CCF GLCC Open Source Programming Summer Camp] Design and Development of the KubeSphere Graphical Management Interface for Fluid
+
+Speaker:
+
+- @林福涛
+
+Attendees:
+
+- @万宏明@kubesphere
+- @WanYiJun
+- @林福涛
+- @顾荣
+- @车漾
+- @徐之浩
+- @顺顺
+- @王雷
+- @徐进
+- @潘潘
+- @静坤
+- @周盛文
+- @基国鼎
+- @陈鹏奇
+- @维尼
+- @徐恺睿
+- @吴江鹏
+- @小天(史皓天)
+- @云原生-巴素敏
+
+Minutes:
+
+The meeting focused on the collaboration between the Fluid open-source community and KubeSphere to develop a graphical management interface, covering the technical solution design, deployment strategies, and future development plans.
+
+Video Records:
+
+- [2025-07-09-topic](https://youtu.be/3goxjckCquc)
+
 ### 2025/06/26
 
 Topic:

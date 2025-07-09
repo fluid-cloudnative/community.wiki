@@ -25,6 +25,7 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
+| 2025/07/09 16:00 | @林福涛 | @万宏明<br>@WanYiJun<br>@林福涛<br>@林福涛<br>@车漾<br>@顾荣<br>@徐之浩<br>@顺顺<br>@王雷<br>@徐进<br>@潘潘<br>@静坤<br>@周盛文<br>@基国鼎<br>@陈鹏奇<br>@维尼<br>@徐恺睿<br>@吴江鹏<br>@小天(史皓天)<br>@云原生-巴素敏 | [CCF GLCC Open Source Programming Summer Camp] Design and Development of the KubeSphere Graphical Management Interface for Fluid | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20250709) |
 | 2025/06/26 15:30 | @顾荣 | @车漾<br>@顾荣<br>@郭雄锋<br>@基国鼎<br>@徐恺睿<br>@苗西南<br>@姚仁杰<br>@吴韦浩<br>@吴江鹏 | Fluid Open Source Community Progress Update | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20250626) |
 | 2025/06/11 12:30 | @车漾 | @车漾<br>@徐之浩<br>@顾荣<br>@基国鼎<br>@徐恺睿<br>@苗西南<br>@吴韦浩<br>@徐进<br>@吴江鹏<br>@陈鹏奇<br>@我也不知道 | Fluid Open Source Community Progress Update | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20250611) |
 | 2025/05/28 16:45 | @玖宇<br>@车漾 | @玖宇<br>@车漾<br>@徐之浩<br>@张磊Steven<br>@顾荣<br>@刘非凡<br>@基国鼎<br>@徐恺睿<br>@苗西南<br>@姚仁杰<br>@徐进<br>@吴江鹏 | Fluid Open Source Community Progress Update | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20250528) |
