@@ -1,5 +1,35 @@
 ## Community Meeting Minutes
 
+### 2025/07/24
+
+Topic:
+
+- Fluid Open Source Community Progress Update
+
+Speaker:
+
+- @车漾
+
+Attendees:
+
+- @车漾
+- @顾荣
+- @徐之浩
+- @林福涛
+- @litchi
+- @徐进
+- @陈鹏奇
+- @基国鼎
+- @吴江鹏
+
+Minutes:
+
+Fluid Open Source Community Progress Update
+
+Video Records:
+
+- [2025-07-24-topic](https://youtu.be/PdLlmhYuxqM)
+
 ### 2025/07/09
 
 Topic:
