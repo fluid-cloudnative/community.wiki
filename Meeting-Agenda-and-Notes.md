@@ -476,7 +476,6 @@ Attendees:
 - @刘非凡
 - @刘志强
 
-
 Minutes:
 
 Research and Sharing on Fluid's Dynamic Scaling Capabilities
@@ -543,7 +542,6 @@ Attendees:
 - @曹野
 - @刘志强
 
-
 Minutes:
 
 Fluid 1.1 Planning
@@ -587,7 +585,6 @@ Attendees:
 - @陈启明
 - @刘非凡
 - @李宇航
-
 
 Minutes:
 
@@ -639,7 +636,6 @@ Attendees:
 - @刘非凡
 - @李宇航
 
-
 Minutes:
 
 Practice of accelerating large model deployment based on Fluid+KServe
@@ -685,7 +681,6 @@ Attendees:
 - @刘栗荣
 - @陈启明
 
-
 Minutes:
 
 How to use Fluid in Kubeflow Pipelines
@@ -725,7 +720,6 @@ Attendees:
 - @金志敏
 - @fangke
 - @田子杰
-
 
 Minutes:
 
