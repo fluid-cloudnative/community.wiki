@@ -18,6 +18,9 @@ For more information, please join the DingTalk group.
 
 **DingTalk Group Link:** [`https://qr.dingtalk.com/action/joingroup`](https://qr.dingtalk.com/action/joingroup?code=v1,k1,pwc5bayuwCb8QJQp5tjlOvvu+XK4GNfomlsxj3fUzFw=&_dt_no_comment=1&origin=11)
 
+**Meeting Calendar:** [Subscribe](https://calendar.app.google/gabLc77ELjwgGXM4A)
+
+
 If you want to add your proposed agenda items, demo or feature requests, please click [here](https://docs.google.com/document/d/1RMMzvlkGz7INSGDMZqZlXzipEN8ga2xuMCZvPYoTOPo/edit?usp=sharing).
 
 ***
