@@ -18,12 +18,16 @@ For more information, please join the DingTalk group.
 
 **DingTalk Group Link:** [`https://qr.dingtalk.com/action/joingroup`](https://qr.dingtalk.com/action/joingroup?code=v1,k1,pwc5bayuwCb8QJQp5tjlOvvu+XK4GNfomlsxj3fUzFw=&_dt_no_comment=1&origin=11)
 
+**Meeting Calendar:**  [`Subscribe`](https://calendar.app.google/gabLc77ELjwgGXM4A)
+
+
 If you want to add your proposed agenda items, demo or feature requests, please click [here](https://docs.google.com/document/d/1RMMzvlkGz7INSGDMZqZlXzipEN8ga2xuMCZvPYoTOPo/edit?usp=sharing).
 
 ***
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
 | 2025/08/20 15:30 | To Be Determined |  | To Be Determined | [Minutes & Record]() |
+| 2025/08/21 16:30 | @玖宇 |  | Best Practices for Fluid on Large-Scale Kubernetes Clusters | [Minutes & Record]() |
 | 2025/08/07 16:30 | @林福涛 | @车漾<br>@顾荣<br>@林福涛<br>@曾祥超<br>@WanYiJun<br>@hongming<br>@徐进<br>@陈鹏奇<br>@基国鼎<br>@吴江鹏<br>@徐恺睿<br>@frank<br>@苗西南<br>@周盛文<br>@史皓天<br>@赵志轩 | [CCF GLCC Open Source Programming Summer Camp] Mid-Term Progress Meeting on the Project "Design and Development of a Graphical Management Interface for Fluid on KubeSphere" | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20250807) |
 | 2025/07/24 16:30 | @车漾 | @车漾<br>@顾荣<br>@徐之浩<br>@林福涛<br>@litchi<br>@徐进<br>@陈鹏奇<br>@基国鼎<br>@吴江鹏 | Fluid Open Source Community Progress Update | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20250724) |
 | 2025/07/09 16:00 | @林福涛 | @万宏明<br>@WanYiJun<br>@林福涛<br>@林福涛<br>@车漾<br>@顾荣<br>@徐之浩<br>@顺顺<br>@王雷<br>@徐进<br>@潘潘<br>@静坤<br>@周盛文<br>@基国鼎<br>@陈鹏奇<br>@维尼<br>@徐恺睿<br>@吴江鹏<br>@小天(史皓天)<br>@云原生-巴素敏 | [CCF GLCC Open Source Programming Summer Camp] Design and Development of the KubeSphere Graphical Management Interface for Fluid | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20250709) |
