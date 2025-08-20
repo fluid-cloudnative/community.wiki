@@ -1,5 +1,39 @@
 ## Community Meeting Minutes
 
+### 2025/08/20
+
+Topic:
+
+- Best Practices for Fluid on Large-Scale Kubernetes Clusters
+
+Speaker:
+
+- @玖宇
+
+Attendees:
+
+- @顾荣
+- @车漾
+- 玖宇
+- @林福涛
+- @dj.mei
+- zm
+- 曹一凡
+- 卓柯
+- Fenju
+- @徐进
+- @陈鹏奇
+- @吴江鹏
+- @基国鼎
+
+Minutes:
+
+Best Practices for Fluid on Large-Scale Kubernetes Clusters
+
+Video Records:
+
+- [2025-08-20-topic](https://youtu.be/sJLQDar8rwM)
+
 ### 2025/08/07
 
 Topic:
