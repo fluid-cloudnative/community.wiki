@@ -4,9 +4,9 @@ The Fluid Project holds bi-weekly community online meeting.
 
 **Meeting Application:** [DingTalk](https://www.dingtalk.com/en)
 
-**Meeting Id:** `858 553 3315`
+**Meeting Id:** `179 175 7288`
 
-**Time:** `16:30 Thursday，bi-weekly`
+**Time:** `10:00 Friday，bi-weekly`
 
 **Time zone:** `Beijing, Shanghai`
 
@@ -20,12 +20,12 @@ For more information, please join the DingTalk group.
 
 **Meeting Calendar:**  [`Subscribe`](https://calendar.app.google/gabLc77ELjwgGXM4A)
 
-
 If you want to add your proposed agenda items, demo or feature requests, please click [here](https://docs.google.com/document/d/1RMMzvlkGz7INSGDMZqZlXzipEN8ga2xuMCZvPYoTOPo/edit?usp=sharing).
 
 ***
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
+| 2025/09/05 10:00 |  |  | An Overview of Curvine: High-Performance Distributed Caching and How to Use its Hot Table Capability | [Minutes & Record]() |
 | 2025/08/20 15:30 | @玖宇 | @车漾<br>@顾荣<br>@玖宇<br>@林福涛<br>@zm<br>@dj.mei<br>@曹一凡<br>@卓柯<br>@Fenju<br>@徐进<br>@陈鹏奇<br>@基国鼎<br>@吴江鹏 | Best Practices for Fluid on Large-Scale Kubernetes Clusters | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20250820) |
 | 2025/08/07 16:30 | @林福涛 | @车漾<br>@顾荣<br>@林福涛<br>@曾祥超<br>@WanYiJun<br>@hongming<br>@徐进<br>@陈鹏奇<br>@基国鼎<br>@吴江鹏<br>@徐恺睿<br>@frank<br>@苗西南<br>@周盛文<br>@史皓天<br>@赵志轩 | [CCF GLCC Open Source Programming Summer Camp] Mid-Term Progress Meeting on the Project "Design and Development of a Graphical Management Interface for Fluid on KubeSphere" | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20250807) |
 | 2025/07/24 16:30 | @车漾 | @车漾<br>@顾荣<br>@徐之浩<br>@林福涛<br>@litchi<br>@徐进<br>@陈鹏奇<br>@基国鼎<br>@吴江鹏 | Fluid Open Source Community Progress Update | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20250724) |
