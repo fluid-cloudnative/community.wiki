@@ -36,7 +36,7 @@ An Overview of Curvine: High-Performance Distributed Caching and How to Use its 
 
 Video Records:
 
-- [2025-08-20-topic](https://youtu.be/LGqV96WvrRc)
+- [2025-09-05-topic](https://youtu.be/LGqV96WvrRc)
 
 ### 2025/08/20
 
