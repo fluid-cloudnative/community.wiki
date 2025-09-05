@@ -1,5 +1,43 @@
 ## Community Meeting Minutes
 
+### 2025/09/05
+
+Topic:
+
+- An Overview of Curvine: High-Performance Distributed Caching and How to Use its Hot Table Capability
+
+Speaker:
+
+- @付庆午
+
+Attendees:
+
+- @付庆午
+- @岁希👻
+- @顾荣
+- @车漾
+- @邢乃路
+- @徐之浩
+- @玖宇
+- @林福涛
+- @蒋龙
+- @张三
+- @tmp
+- @徐恩
+- @静坤
+- @徐进
+- @陈鹏奇
+- @基国鼎
+- @吴江鹏
+
+Minutes:
+
+An Overview of Curvine: High-Performance Distributed Caching and How to Use its Hot Table Capability
+
+Video Records:
+
+- [2025-08-20-topic](https://youtu.be/LGqV96WvrRc)
+
 ### 2025/08/20
 
 Topic:
