@@ -1,5 +1,33 @@
 ## Community Meeting Minutes
 
+### 2025/09/24
+
+Topic:
+
+- Final Review Meeting: KubeSphere GUI Design and Development for Fluid
+
+Speaker:
+
+- @林福涛
+
+Attendees:
+
+- @史皓天
+- @顾荣
+- @林福涛
+- @hongming
+- @WanYiJun
+- @静坤
+- @基国鼎
+
+Minutes:
+
+Final Review Meeting: KubeSphere GUI Design and Development for Fluid
+
+Video Records:
+
+- [2025-09-24-topic](https://youtu.be/dwqybLRyxcY)
+
 ### 2025/09/05
 
 Topic:
