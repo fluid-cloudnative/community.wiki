@@ -1,5 +1,41 @@
 ## Community Meeting Minutes
 
+### 2025/10/16
+
+Topic:
+
+- Co-optimization of 3FS and Fluid in Cloud-Native Environments for Large-Scale AI Workloads
+
+Speaker:
+
+- @Eliza
+
+Attendees:
+
+- @Eliza
+- @顾荣
+- @扬礼
+- @徐进
+- @周盛文
+- @周宇欣
+- @高梓博
+- @王贤就
+- @Wb
+- @基国鼎
+- @王盼盼
+- @吴江鹏
+- @闵甜
+- @王博(wb)
+- @陈鹏奇
+
+Minutes:
+
+Co-optimization of 3FS and Fluid in Cloud-Native Environments for Large-Scale AI Workloads
+
+Video Records:
+
+- [2025-10-16-topic](https://youtu.be/9jC7C2W0jC4)
+
 ### 2025/09/24
 
 Topic:
