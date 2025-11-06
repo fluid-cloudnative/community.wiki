@@ -4,9 +4,9 @@ The Fluid Project holds bi-weekly community online meeting.
 
 **Meeting Application:** [DingTalk](https://www.dingtalk.com/en)
 
-**Meeting Id:** `436 866 3056`
+**Meeting Id:** `101 579 0697`
 
-**Time:** `16:30 Thursday，bi-weekly`
+**Time:** `15:00 Friday, bi-weekly`
 
 **Time zone:** `Beijing, Shanghai`
 
@@ -25,7 +25,7 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 ***
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
-| 2025/10/30 16:30 | To be determined |  | To be determined | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20251030) |
+| 2025/11/07 15:00 |  |  | Fluid Open Source Community Progress Update | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20251030) |
 | 2025/10/16 11:00 | @Eliza | @Eliza<br>@顾荣<br>@扬礼<br>@徐进<br>@周盛文<br>@周宇欣<br>@高梓博<br>@王贤就<br>@Wb<br>@基国鼎<br>@王盼盼<br>@吴江鹏<br>@闵甜<br>@王博(wb)<br>@陈鹏奇 | Co-optimization of 3FS and Fluid in Cloud-Native Environments for Large-Scale AI Workloads | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20251016) |
 | 2025/09/25 10:30 | @林福涛 | @史皓天<br>@顾荣<br>@林福涛<br>@hongming<br>@WanYiJun<br>@基国鼎<br>@静坤 | Final Review Meeting: KubeSphere GUI Design and Development for Fluid | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20250925) |
 | 2025/09/05 10:00 | @付庆午 | @付庆午<br>@岁希👻<br>@邢乃路<br>@车漾<br>@顾荣<br>@徐之浩<br>@玖宇<br>@林福涛<br>@蒋龙<br>@张三<br>@tmp<br>@徐恩<br>@静坤<br>@徐进<br>@陈鹏奇<br>@基国鼎<br>@吴江鹏 | An Overview of Curvine: High-Performance Distributed Caching and How to Use its Hot Table Capability | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20250905) |
