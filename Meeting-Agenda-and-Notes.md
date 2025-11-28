@@ -1,5 +1,25 @@
 ## Community Meeting Minutes
 
+### 2025/11/28
+
+Topic:
+
+- Fluid Open Source Community Progress Update
+
+Speaker:
+
+- @基国鼎
+
+Attendees:
+
+Minutes:
+
+Fluid Open Source Community Progress Update
+
+Video Records:
+
+- [2025-11-28-topic]()
+
 ### 2025/11/07
 
 Topic:
