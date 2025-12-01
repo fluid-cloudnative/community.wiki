@@ -1,5 +1,27 @@
 ## Community Meeting Minutes
 
+### 2025/12/11
+
+Topic:
+
+- To be determined
+
+Speaker:
+
+- To be determined
+
+Attendees:
+
+
+
+Minutes:
+
+
+
+Video Records:
+
+- [2025-12-11-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+
 ### 2025/11/28
 
 Topic:

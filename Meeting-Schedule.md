@@ -25,6 +25,7 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 ***
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
+| 2025/12/11 16:30 | To be determined |  | To be determined | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20251211) |
 | 2025/11/28 16:30 | @基国鼎 | @车漾<br>@顾荣<br>@玖宇<br>@徐之浩<br>@郑鑫磊<br>@徐进<br>@王贤就<br>@基国鼎<br>@苗西南<br>@王盼盼<br>@吴江鹏<br>@陈鹏奇 | Fluid Open Source Community Progress Update | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20251128) |
 | 2025/11/07 15:00 | @车漾 | @车漾<br>@顾荣<br>@张峻铭<br>@徐之浩<br>@milv<br>@徐进<br>@周盛文<br>@周宇欣<br>@高梓博<br>@王贤就<br>@基国鼎<br>@王盼盼<br>@吴江鹏<br>@闵甜<br>@陈鹏奇 | Fluid Open Source Community Progress Update | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20251107) |
 | 2025/10/16 11:00 | @Eliza | @Eliza<br>@顾荣<br>@扬礼<br>@徐进<br>@周盛文<br>@周宇欣<br>@高梓博<br>@王贤就<br>@Wb<br>@基国鼎<br>@王盼盼<br>@吴江鹏<br>@闵甜<br>@王博(wb)<br>@陈鹏奇 | Co-optimization of 3FS and Fluid in Cloud-Native Environments for Large-Scale AI Workloads | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20251016) |
