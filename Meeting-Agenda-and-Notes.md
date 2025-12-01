@@ -12,13 +12,26 @@ Speaker:
 
 Attendees:
 
+- @车漾
+- @顾荣
+- @徐之浩
+- @玖宇
+- @徐进
+- @王贤就
+- @基国鼎
+- @郑鑫磊
+- @苗西南
+- @王盼盼
+- @吴江鹏
+- @陈鹏奇
+
 Minutes:
 
 Fluid Open Source Community Progress Update
 
 Video Records:
 
-- [2025-11-28-topic]()
+- [2025-11-28-topic](https://youtu.be/5mdrm4EIr0k)
 
 ### 2025/11/07
 
