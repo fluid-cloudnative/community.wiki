@@ -1,26 +1,26 @@
 ## Community Meeting Minutes
 
-### 2025/12/11
+### 2025/12/12
 
 Topic:
 
-- To be determined
+- Fluid New Feature Analysis: Dynamic Update of Runtime Configuration
 
 Speaker:
 
-- To be determined
+- @徐之浩
 
 Attendees:
 
-
+- TBD
 
 Minutes:
 
-
+Fluid New Feature Analysis: Dynamic Update of Runtime Configuration
 
 Video Records:
 
-- [2025-12-11-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+- [2025-12-12-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
 
 ### 2025/11/28
 
