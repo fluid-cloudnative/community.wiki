@@ -1,6 +1,6 @@
 ## Community Meeting Minutes
 
-### 2025/12/12
+### 2025/12/25
 
 Topic:
 
