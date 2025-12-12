@@ -4,6 +4,28 @@
 
 Topic:
 
+- TBD
+
+Speaker:
+
+- TBD
+
+Attendees:
+
+- TBD
+
+Minutes:
+
+TBD
+
+Video Records:
+
+- [2025-12-25-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+
+### 2025/12/12
+
+Topic:
+
 - Fluid New Feature Analysis: Dynamic Update of Runtime Configuration
 
 Speaker:
@@ -12,7 +34,14 @@ Speaker:
 
 Attendees:
 
-- TBD
+- @车漾
+- @顾荣
+- @玖宇
+- @徐之浩
+- @王盼盼
+- @基国鼎
+- @王贤就
+- @徐进
 
 Minutes:
 
@@ -20,7 +49,7 @@ Fluid New Feature Analysis: Dynamic Update of Runtime Configuration
 
 Video Records:
 
-- [2025-12-12-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+- [2025-12-12-topic](https://youtu.be/UhlwMYQqyBc)
 
 ### 2025/11/28
 
