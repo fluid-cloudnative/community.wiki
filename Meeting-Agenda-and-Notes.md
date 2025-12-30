@@ -1,5 +1,25 @@
 ## Community Meeting Minutes
 
+### 2026/01/15
+
+Topic:
+
+- TBD
+
+Speaker:
+
+- TBD
+
+Attendees:
+
+- TBD
+
+Minutes:
+
+Video Records:
+
+- [2026-01-15-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+
 ### 2025/12/30
 
 Topic:
@@ -12,7 +32,15 @@ Speaker:
 
 Attendees:
 
-- TBD
+- @玖宇
+- @顾荣
+- @车漾
+- @徐之浩
+- @闵甜
+- @吴江鹏
+- @徐进
+- @基国鼎
+- @陈鹏奇
 
 Minutes:
 
@@ -20,7 +48,7 @@ Full Support for Cross-Namespace Data Sharing in Fluid Sidecar Mode: Enabling Ef
 
 Video Records:
 
-- [2025-12-30-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+- [2025-12-30-topic](https://youtu.be/q4UTBqShoaA)
 
 ### 2025/12/12
 

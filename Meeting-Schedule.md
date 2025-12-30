@@ -6,7 +6,7 @@ The Fluid Project holds bi-weekly community online meeting.
 
 **Meeting Id:** `923 266 9162`
 
-**Time:** `16:30 Tuesday, bi-weekly`
+**Time:** `16:30 Thursday, bi-weekly`
 
 **Time zone:** `Beijing, Shanghai`
 
@@ -25,7 +25,8 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 ***
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
-| 2025/12/25 16:00 | @玖宇 | TBD | Full Support for Cross-Namespace Data Sharing in Fluid Sidecar Mode | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20251230) |
+| 2026/01/15 16:30 | TBD | TBD | TBD | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20260115) |
+| 2025/12/30 16:30 | @玖宇 | @车漾<br>@顾荣<br>@玖宇<br>@徐之浩<br>@徐进<br>@陈鹏奇<br>@基国鼎<br>@吴江鹏<br>@闵甜 | Full Support for Cross-Namespace Data Sharing in Fluid Sidecar Mode | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20251230) |
 | 2025/12/12 16:00 | @徐之浩 | @车漾<br>@顾荣<br>@玖宇<br>@徐之浩<br>@徐进<br>@王贤就<br>@基国鼎<br>@王盼盼 | Fluid New Feature Analysis: Dynamic Update of Runtime Configuration | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20251212) |
 | 2025/11/28 16:30 | @基国鼎 | @车漾<br>@顾荣<br>@玖宇<br>@徐之浩<br>@郑鑫磊<br>@徐进<br>@王贤就<br>@基国鼎<br>@苗西南<br>@王盼盼<br>@吴江鹏<br>@陈鹏奇 | Fluid Open Source Community Progress Update | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20251128) |
 | 2025/11/07 15:00 | @车漾 | @车漾<br>@顾荣<br>@张峻铭<br>@徐之浩<br>@milv<br>@徐进<br>@周盛文<br>@周宇欣<br>@高梓博<br>@王贤就<br>@基国鼎<br>@王盼盼<br>@吴江鹏<br>@闵甜<br>@陈鹏奇 | Fluid Open Source Community Progress Update | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20251107) |
