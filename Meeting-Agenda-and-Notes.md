@@ -1,14 +1,14 @@
 ## Community Meeting Minutes
 
-### 2025/12/25
+### 2025/12/30
 
 Topic:
 
-- TBD
+- Full Support for Cross-Namespace Data Sharing in Fluid Sidecar Mode
 
 Speaker:
 
-- TBD
+- @玖宇
 
 Attendees:
 
@@ -16,11 +16,11 @@ Attendees:
 
 Minutes:
 
-TBD
+Full Support for Cross-Namespace Data Sharing in Fluid Sidecar Mode: Enabling Efficient Collaboration in Serverless and Multi-Tenant Environments
 
 Video Records:
 
-- [2025-12-25-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+- [2025-12-30-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
 
 ### 2025/12/12
 
