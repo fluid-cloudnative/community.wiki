@@ -1,14 +1,14 @@
 ## Community Meeting Minutes
 
-### 2026/01/15
+### 2026/01/20
 
 Topic:
 
-- TBD
+- Milestone Achieved: A Retrospective on Fluid's Journey to CNCF Incubation
 
 Speaker:
 
-- TBD
+- @顾荣
 
 Attendees:
 
@@ -18,7 +18,7 @@ Minutes:
 
 Video Records:
 
-- [2026-01-15-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+- [2026-01-20-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
 
 ### 2025/12/30
 
