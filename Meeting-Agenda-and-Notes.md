@@ -29,6 +29,7 @@ Topic:
 Speaker:
 
 - @顾荣
+- @车漾
 
 Attendees:
 
@@ -43,6 +44,8 @@ Attendees:
 - @基国鼎
 
 Minutes:
+
+Fluid has reached a key milestone on its cloud-native journey by being officially promoted to a CNCF Incubation roject, a recognition of its mature technical value in data orchestration and wide industry approval since joining the CNCF Sandbox in 2021. Its open source community will host a biweekly meeting where core founders will share the technical accumulation and community co-construction stories behind this promotion, offering a full view of Fluid’s promotion journey for contributors, users and tech enthusiasts in the cloud-native data field.
 
 Video Records:
 
