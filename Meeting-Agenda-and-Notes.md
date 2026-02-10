@@ -1,14 +1,16 @@
 ## Community Meeting Minutes
 
-### 2026/02/05
+### 2026/02/11
 
 Topic:
 
-- TBD
+- Fluid Community Progress & Interpretation of 2026 LFX Mentorship Spring Projects
 
 Speaker:
 
-- TBD
+- @车漾
+- @徐之浩
+- @郭彤宇
 
 Attendees:
 
@@ -16,9 +18,11 @@ Attendees:
 
 Minutes:
 
+This meeting focuses on the synchronization of Fluid community updates and the in-depth interpretation of 2026 LFX Mentorship spring open source internship projects. It reviews the community's versions, features and the progress of Issue/PR processing, and also elaborates on the details of three internship projects, providing an opportunity for students interested in applying to ask questions and communicate.
+
 Video Records:
 
-- [2026-02-05-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+- [2026-02-11-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
 
 ### 2026/01/20
 
