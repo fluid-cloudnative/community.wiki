@@ -1,5 +1,27 @@
 ## Community Meeting Minutes
 
+### 2026/03/05
+
+Topic:
+
+- TBD
+
+Speaker:
+
+- TBD
+
+Attendees:
+
+- TBD
+
+Minutes:
+
+TBD
+
+Video Records:
+
+- [2026-03-05-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+
 ### 2026/02/11
 
 Topic:
@@ -9,12 +31,15 @@ Topic:
 Speaker:
 
 - @车漾
-- @徐之浩
-- @郭彤宇
 
 Attendees:
 
-- TBD
+- @车漾
+- @顾荣
+- @吴江鹏
+- @徐进
+- @陈鹏奇
+- @基国鼎
 
 Minutes:
 
@@ -22,7 +47,7 @@ This meeting focuses on the synchronization of Fluid community updates and the i
 
 Video Records:
 
-- [2026-02-11-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+- [2026-02-11-topic](https://youtu.be/buVB0Ug7F48)
 
 ### 2026/01/20
 
