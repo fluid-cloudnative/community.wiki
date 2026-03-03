@@ -4,7 +4,7 @@
 
 Topic:
 
-- TBD
+- Evolution of Tencent Cloud GooseFS Integration with Fluid: From GooseFSRuntime to Fluid ThinRuntime
 
 Speaker:
 
@@ -16,7 +16,9 @@ Attendees:
 
 Minutes:
 
-TBD
+GooseFSRuntime was originally created for fully private deployments of GooseFS, where the GooseFS cluster ran in the user’s environment. As Tencent Cloud GooseFS has evolved to a fully managed service, GooseFSRuntime has become obsolete.
+
+With the development of the Fluid community, ThinRuntime has been introduced and matured as a lightweight, pluggable runtime extension mechanism. It offers significant advantages in operational convenience, integration complexity, and code size. Therefore, we plan to replace the GooseFSRuntime module with ThinRuntime.
 
 Video Records:
 
