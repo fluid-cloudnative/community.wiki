@@ -1,10 +1,10 @@
 ## Community Meeting Minutes
 
-### 2026/03/05
+### 2026/03/19
 
 Topic:
 
-- Evolution of Tencent Cloud GooseFS Integration with Fluid: From GooseFSRuntime to Fluid ThinRuntime
+- TBD
 
 Speaker:
 
@@ -16,13 +16,44 @@ Attendees:
 
 Minutes:
 
+TBD
+
+Video Records:
+
+- [2026-03-19-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+
+### 2026/03/05
+
+Topic:
+
+- Evolution of Tencent Cloud GooseFS Integration with Fluid: From GooseFSRuntime to Fluid ThinRuntime
+
+Speaker:
+
+- @jayzhenghan
+
+Attendees:
+
+- @jayzhenghan
+- @顾荣
+- @徐之浩
+- @Rlax
+- @Yannic
+- @dingtalk
+- @王晓阳
+- @徐进
+- @基国鼎
+- @陈鹏奇
+
+Minutes:
+
 GooseFSRuntime was originally created for fully private deployments of GooseFS, where the GooseFS cluster ran in the user’s environment. As Tencent Cloud GooseFS has evolved to a fully managed service, GooseFSRuntime has become obsolete.
 
 With the development of the Fluid community, ThinRuntime has been introduced and matured as a lightweight, pluggable runtime extension mechanism. It offers significant advantages in operational convenience, integration complexity, and code size. Therefore, we plan to replace the GooseFSRuntime module with ThinRuntime.
 
 Video Records:
 
-- [2026-03-05-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+- [2026-03-05-topic](https://youtu.be/QSgGAn_DA30)
 
 ### 2026/02/11
 
