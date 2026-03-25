@@ -1,14 +1,16 @@
 ## Community Meeting Minutes
 
-### 2026/03/19
+### 2026/03/26
 
 Topic:
 
-- TBD
+- Welcome & Intros — New participants
+- Community Update
+- Open Floor — Q&A and pending reviews
 
 Speaker:
 
-- TBD
+- @车漾
 
 Attendees:
 
@@ -16,11 +18,18 @@ Attendees:
 
 Minutes:
 
-TBD
+- Welcome & Intros — New participants
+- Community Updates
+  - [CNCF Incubation Announcement: Fluid accepted as CNCF Incubating Project](https://www.cncf.io/blog/2026/03/24/fluid-becomes-a-cncf-incubating-project/)
+  - Tech Discuss:
+    - [Context optimization for Dataset reconcile](https://github.com/fluid-cloudnative/fluid/issues/5705)
+    - [Distributed tracing for Runtime reconcile](https://github.com/fluid-cloudnative/fluid/issues/5706)
+  - [Ecosystem: KubeStellar Console integration invitation — guided install mission with pre-flight checks & AI-assisted troubleshooting](https://github.com/fluid-cloudnative/fluid/issues/5698)
+- Open Floor — Q&A and pending reviews
 
 Video Records:
 
-- [2026-03-19-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+- [2026-03-26-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
 
 ### 2026/03/05
 

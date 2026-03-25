@@ -4,7 +4,7 @@ The Fluid Project holds bi-weekly community online meeting.
 
 **Meeting Application:** [DingTalk](https://www.dingtalk.com/en)
 
-**Meeting Id:** `952 468 9030`
+**Meeting Id:** `315 321 1885`
 
 **Time:** `16:00 Thursday, bi-weekly`
 
@@ -25,7 +25,7 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 ***
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
-| 2026/03/19 16:00 | TBD | TBD | TBD | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20260319) |
+| 2026/03/26 16:00 | @车漾 | TBD | Welcome & Intros — New participants; Community Update; Open Floor — Q&A and pending reviews | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20260326) |
 | 2026/03/05 15:00 | @jayzhenghan | @jayzhenghan<br>@顾荣<br>@徐之浩<br>@Rlax<br>@Yannic<br>@dingtalk<br>@王晓阳<br>@徐进<br>@基国鼎<br>@陈鹏奇 | Evolution of Tencent Cloud GooseFS Integration with Fluid: From GooseFSRuntime to Fluid ThinRuntime | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20260305) |
 | 2026/02/11 15:00 | @车漾 | @车漾<br>@顾荣<br>@吴江鹏<br>@徐进<br>@陈鹏奇<br>@基国鼎 | Fluid Community Progress & Interpretation of 2026 LFX Mentorship Spring Projects | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20260211) |
 | 2026/01/20 16:00 | @顾荣<br>@车漾 | @顾荣<br>@车漾<br>@高甲<br>@徐之浩<br>@徐进<br>@陈鹏奇<br>@徐进<br>@基国鼎<br>@吴江鹏 | Milestone Achieved: A Retrospective on Fluid's Journey to CNCF Incubation | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20260120) |
