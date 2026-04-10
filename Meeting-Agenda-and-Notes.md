@@ -1,6 +1,6 @@
 ## Community Meeting Minutes
 
-### 2026/04/09
+### 2026/04/23
 
 Topic:
 
@@ -20,7 +20,37 @@ TBD
 
 Video Records:
 
-- [2026-04-09-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+- [2026-04-23-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+
+### 2026/04/09
+
+Topic:
+
+Fluid Community Sync: Updates, Roadmap, Cache Runtime & advancedStatefulSet Tech Discussion
+
+Speaker:
+
+- @车漾
+
+Attendees:
+
+- @车漾
+- @顾荣
+- @徐之浩
+- @杨许玮
+- @吴江鹏
+- @陈鹏奇
+- @高梓博
+- @基国鼎
+- @徐进
+
+Minutes:
+
+Welcomed new joiners, shared community updates and FY26 roadmap, discussed extending cache runtime interface and supporting advancedStatefulSet, followed by Q&A and pending reviews.
+
+Video Records:
+
+- [2026-04-09-topic](https://youtu.be/0txVOY9gQd4)
 
 ### 2026/03/26
 
