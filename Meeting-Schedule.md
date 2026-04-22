@@ -4,7 +4,7 @@ The Fluid Project holds bi-weekly community online meeting.
 
 **Meeting Application:** [DingTalk](https://www.dingtalk.com/en)
 
-**Meeting Id:** `315 321 1885`
+**Meeting Id:** `790 401 1169`
 
 **Time:** `16:00 Thursday, bi-weekly`
 
@@ -25,7 +25,7 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 ***
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
-| 2026/04/23 16:00 | TBD | TBD | TBD | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20260423) |
+| 2026/04/23 16:00 | Fluid CLI Evolution: AI-Assisted Cluster Diagnostics | TBD | TBD | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20260423) |
 | 2026/04/09 16:00 | @车漾 | @车漾<br>@顾荣<br>@徐之浩<br>@杨许玮<br>@吴江鹏<br>@陈鹏奇<br>@基国鼎<br>@徐进<br>@高梓博 | Fluid Community Sync: Updates, Roadmap, Cache Runtime & advancedStatefulSet Tech Discussion | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20260409) |
 | 2026/03/26 16:00 | @车漾 | @车漾<br>@顾荣<br>@徐之浩<br>@玖宇<br>@杨许玮<br>@魏博锴<br>@朱泽澄<br>@任瑞锋<br>@吴江鹏<br>@徐进<br>@基国鼎 | Welcome & Intros — New participants; Community Update; Open Floor — Q&A and pending reviews | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20260326) |
 | 2026/03/05 15:00 | @jayzhenghan | @jayzhenghan<br>@顾荣<br>@徐之浩<br>@Rlax<br>@Yannic<br>@dingtalk<br>@王晓阳<br>@徐进<br>@基国鼎<br>@陈鹏奇 | Evolution of Tencent Cloud GooseFS Integration with Fluid: From GooseFSRuntime to Fluid ThinRuntime | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20260305) |
