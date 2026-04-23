@@ -1,10 +1,10 @@
 ## Community Meeting Minutes
 
-### 2026/04/23
+### 2026/05/07
 
 Topic:
 
-Fluid CLI Evolution: AI-Assisted Cluster Diagnostics
+TBD
 
 Speaker:
 
@@ -16,11 +16,40 @@ Attendees:
 
 Minutes:
 
+
+
+Video Records:
+
+- [2026-05-07-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+
+### 2026/04/23
+
+Topic:
+
+Fluid CLI Evolution: AI-Assisted Cluster Diagnostics
+
+Speaker:
+
+- @徐之浩
+
+Attendees:
+
+- @车漾
+- @顾荣
+- @徐之浩
+- @杨许玮
+- @吴江鹏
+- @陈鹏奇
+- @徐进
+- @基国鼎
+
+Minutes:
+
 This meeting introduced Fluid CLI's new AI-assisted diagnostic capabilities, featuring one-click resource inspection, automated data collection, and an extensible framework for LLM integration. A live demo showcased rapid fault localization in production clusters, demonstrating how the enhanced CLI lowers troubleshooting complexity for cross-domain Fluid deployments.
 
 Video Records:
 
-- [2026-04-23-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+- [2026-04-23-topic](https://youtu.be/r7sf_Kd4Glk)
 
 ### 2026/04/09
 
