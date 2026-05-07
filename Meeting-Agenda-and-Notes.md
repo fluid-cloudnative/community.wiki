@@ -1,6 +1,6 @@
 ## Community Meeting Minutes
 
-### 2026/05/07
+### 2026/05/14
 
 Topic:
 
@@ -16,11 +16,11 @@ Attendees:
 
 Minutes:
 
-
+This meeting introduced an AI-driven automated PR workflow via OpenCode CLI, featuring strict phase isolation with dual agents, gated test coverage (>75%), and structured handoff contracts. An end-to-end run showcased transforming a single slash command into a reviewed Fluid PR, demonstrating how custom polling tools and a version-controlled "gotchas" ledger prevent AI hallucinations and reduce manual review churn for complex code migrations.
 
 Video Records:
 
-- [2026-05-07-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+- [2026-05-14-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
 
 ### 2026/04/23
 

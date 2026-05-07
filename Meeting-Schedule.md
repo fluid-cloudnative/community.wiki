@@ -25,7 +25,7 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 ***
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
-| 2026/05/07 16:00 | TBD | TBD | TBD | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20260507) |
+| 2026/05/14 16:00 | TBD | TBD | TBD | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20260514) |
 | 2026/04/23 16:00 | @徐之浩 | @车漾<br>@顾荣<br>@徐之浩<br>@杨许玮<br>@吴江鹏<br>@陈鹏奇<br>@基国鼎<br>@徐进 | Fluid CLI Evolution: AI-Assisted Cluster Diagnostics | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20260423) |
 | 2026/04/09 16:00 | @车漾 | @车漾<br>@顾荣<br>@徐之浩<br>@杨许玮<br>@吴江鹏<br>@陈鹏奇<br>@基国鼎<br>@徐进<br>@高梓博 | Fluid Community Sync: Updates, Roadmap, Cache Runtime & advancedStatefulSet Tech Discussion | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20260409) |
 | 2026/03/26 16:00 | @车漾 | @车漾<br>@顾荣<br>@徐之浩<br>@玖宇<br>@杨许玮<br>@魏博锴<br>@朱泽澄<br>@任瑞锋<br>@吴江鹏<br>@徐进<br>@基国鼎 | Welcome & Intros — New participants; Community Update; Open Floor — Q&A and pending reviews | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20260326) |
