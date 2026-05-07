@@ -4,7 +4,7 @@
 
 Topic:
 
-TBD
+Automated PR Workflow with OpenCode: AI-Assisted Test Migration and Bot Review Loop for Fluid
 
 Speaker:
 
