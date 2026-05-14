@@ -1,10 +1,10 @@
 ## Community Meeting Minutes
 
-### 2026/05/14
+### 2026/05/15
 
 Topic:
 
-TBD
+Automated PR Workflow with OpenCode: AI-Assisted Test Migration and Bot Review Loop for Fluid
 
 Speaker:
 
@@ -20,7 +20,7 @@ This meeting introduced an AI-driven automated PR workflow via OpenCode CLI, fea
 
 Video Records:
 
-- [2026-05-14-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+- [2026-05-15-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
 
 ### 2026/04/23
 
