@@ -1,10 +1,10 @@
 ## Community Meeting Minutes
 
-### 2026/05/15
+### 2026/05/29
 
 Topic:
 
-Automated PR Workflow with OpenCode: AI-Assisted Test Migration and Bot Review Loop for Fluid
+TBD
 
 Speaker:
 
@@ -16,11 +16,39 @@ Attendees:
 
 Minutes:
 
+TBD
+
+Video Records:
+
+- [2026-05-29-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+
+### 2026/05/15
+
+Topic:
+
+Automated PR Workflow with OpenCode: AI-Assisted Test Migration and Bot Review Loop for Fluid
+
+Speaker:
+
+- @基国鼎
+
+Attendees:
+
+- @顾荣
+- @徐之浩
+- @杨许玮
+- @徐进
+- @成天华
+- @林福涛
+- @基国鼎
+
+Minutes:
+
 This meeting introduced an AI-driven automated PR workflow via OpenCode CLI, featuring strict phase isolation with dual agents, gated test coverage (>75%), and structured handoff contracts. An end-to-end run showcased transforming a single slash command into a reviewed Fluid PR, demonstrating how custom polling tools and a version-controlled "gotchas" ledger prevent AI hallucinations and reduce manual review churn for complex code migrations.
 
 Video Records:
 
-- [2026-05-15-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+- [2026-05-15-topic](https://youtu.be/EEj7Z5v6tic)
 
 ### 2026/04/23
 
