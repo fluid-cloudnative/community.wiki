@@ -1,14 +1,14 @@
 ## Community Meeting Minutes
 
-### 2026/05/29
+### 2026/05/28
 
 Topic:
 
-TBD
+ModelDistribution: Unified Orchestration for Model Delivery, Distribution, and Pre-warming on ACK One with Fluid
 
 Speaker:
 
-- TBD
+- @王迪
 
 Attendees:
 
@@ -16,11 +16,13 @@ Attendees:
 
 Minutes:
 
-TBD
+Generative AI models, often tens to hundreds of GB in size, suffer from slow cold starts, complex cross-region distribution, and version inconsistency, making elastic inference difficult. Traditional OSS-based model management lacks standardized versioning and metadata.
+
+The ACK One Fleet team presents ModelDistribution, a solution built on Fluid that unifies model delivery, cross-region sync, and cache pre-warming into a single orchestrated pipeline. By decoupling model distribution from pod scheduling, it ensures models are pre-warmed and ready where needed, effectively resolving the “slow loading, hard distribution, version chaos” bottleneck. The session covers the architecture, a demo, and real-world adoption.
 
 Video Records:
 
-- [2026-05-29-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+- [2026-05-28-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
 
 ### 2026/05/15
 
