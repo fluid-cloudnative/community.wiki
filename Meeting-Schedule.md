@@ -4,7 +4,7 @@ The Fluid Project holds bi-weekly community online meeting.
 
 **Meeting Application:** [DingTalk](https://www.dingtalk.com/en)
 
-**Meeting Id:** `313 494 8800`
+**Meeting Id:** `372 785 8322`
 
 **Time:** `16:00 Thursday, bi-weekly`
 
