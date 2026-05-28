@@ -1,6 +1,6 @@
 ## Community Meeting Minutes
 
-### 2026/05/28
+### 2026/05/29
 
 Topic:
 
@@ -22,7 +22,7 @@ The ACK One Fleet team presents ModelDistribution, a solution built on Fluid tha
 
 Video Records:
 
-- [2026-05-28-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+- [2026-05-29-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
 
 ### 2026/05/15
 
