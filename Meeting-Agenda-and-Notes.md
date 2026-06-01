@@ -1,5 +1,27 @@
 ## Community Meeting Minutes
 
+### 2026/06/11
+
+Topic:
+
+TBD
+
+Speaker:
+
+- TBD
+
+Attendees:
+
+- TBD
+
+Minutes:
+
+TBD
+
+Video Records:
+
+- [2026-06-11-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+
 ### 2026/05/29
 
 Topic:
@@ -12,7 +34,12 @@ Speaker:
 
 Attendees:
 
-- TBD
+- @顾荣
+- @车漾
+- @王迪
+- @徐进
+- @陈鹏奇
+- @基国鼎
 
 Minutes:
 
@@ -22,7 +49,7 @@ The ACK One Fleet team presents ModelDistribution, a solution built on Fluid tha
 
 Video Records:
 
-- [2026-05-29-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+- [2026-05-29-topic](https://youtu.be/9H_-LVYUuiw)
 
 ### 2026/05/15
 
