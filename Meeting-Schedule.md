@@ -25,7 +25,7 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 ***
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
-| 2026/06/11 16:00 | TBD | TBD | TBD | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20260611) |
+| 2026/06/11 18:30 | @刘志强 | TBD | Fluid Generic Cache Runtime: Standardized Out-of-Tree Integration and In-Place Runtime Updates | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20260611) |
 | 2026/05/29 16:00 | @王迪 | @顾荣<br>@车漾<br>@王迪<br>@徐进<br>@陈鹏奇<br>@基国鼎 | ModelDistribution: Unified Orchestration for Model Delivery, Distribution, and Pre-warming on ACK One with Fluid | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20260529) |
 | 2026/05/15 16:00 | @基国鼎 | @顾荣<br>@徐之浩<br>@杨许玮<br>@徐进<br>@成天华<br>@林福涛<br>@基国鼎 | Automated PR Workflow with OpenCode: AI-Assisted Test Migration and Bot Review Loop for Fluid | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20260515) |
 | 2026/04/23 16:00 | @徐之浩 | @车漾<br>@顾荣<br>@徐之浩<br>@杨许玮<br>@吴江鹏<br>@陈鹏奇<br>@基国鼎<br>@徐进 | Fluid CLI Evolution: AI-Assisted Cluster Diagnostics | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20260423) |

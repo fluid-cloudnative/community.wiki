@@ -4,11 +4,11 @@
 
 Topic:
 
-TBD
+Fluid Generic Cache Runtime: Standardized Out-of-Tree Integration and In-Place Runtime Updates
 
 Speaker:
 
-- TBD
+- @刘志强
 
 Attendees:
 
@@ -16,7 +16,7 @@ Attendees:
 
 Minutes:
 
-TBD
+This session introduced Fluid Generic Cache Runtime, covering its CRD design, runtime tuning workflow, data operations, and in-place update support. It highlighted how the out-of-tree integration framework and unified APIs reduce the cost of adapting third-party cache engines, while enabling online runtime updates without interrupting workloads.
 
 Video Records:
 
