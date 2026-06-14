@@ -1,5 +1,27 @@
 ## Community Meeting Minutes
 
+### 2026/06/25
+
+Topic:
+
+TBD
+
+Speaker:
+
+- TBD
+
+Attendees:
+
+- TBD
+
+Minutes:
+
+TBD
+
+Video Records:
+
+- [2026-06-25-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+
 ### 2026/06/11
 
 Topic:
@@ -12,7 +34,19 @@ Speaker:
 
 Attendees:
 
-- TBD
+- @顾荣
+- @车漾
+- @玖宇
+- @徐之浩
+- @刘志强
+- @付庆午
+- @闾泽军
+- @徐恩
+- @蒋龙
+- @陈鹏奇
+- @基国鼎
+- @徐进
+- @吴江鹏
 
 Minutes:
 
@@ -20,7 +54,7 @@ This session introduced Fluid Generic Cache Runtime, covering its CRD design, ru
 
 Video Records:
 
-- [2026-06-11-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+- [2026-06-11-topic](https://youtu.be/XM3wgQeEtSo)
 
 ### 2026/05/29
 
