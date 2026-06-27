@@ -1,6 +1,6 @@
 ## Community Meeting Minutes
 
-### 2026/06/25
+### 2026/07/09
 
 Topic:
 
@@ -12,7 +12,7 @@ Speaker:
 
 Attendees:
 
-- TBD
+TBD
 
 Minutes:
 
@@ -20,7 +20,39 @@ TBD
 
 Video Records:
 
-- [2026-06-25-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+- [2026-07-09-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+
+### 2026/06/25
+
+Topic:
+
+Curvine Image Building Strategy and Fluid Alpha Integration Testing Practice
+
+Speaker:
+
+- @刘志强
+
+Attendees:
+
+- @顾荣
+- @车漾
+- @徐之浩
+- @刘志强
+- @闾泽军
+- @刘纪凤
+- @徐博涛
+- @蒋龙
+- @基国鼎
+- @徐进
+- @吴江鹏
+
+Minutes:
+
+The Fluid Bi-weekly Meeting on June 25th focused on the Alpha integration testing of Curvine with the Fluid Generic Cache Runtime. Following a quick recap of the previous demo that validated basic functionalities, the session detailed Curvine’s image building strategy, covering base image selection, dependency management, CI/CD pipelines, multi-arch support, version tags, security scanning, image slimming, and artifact distribution. The community then outlined the Fluid Alpha testing scope, known limitations, and compatibility changes, introducing an end-to-end verification matrix to cover core scenarios like data caching, loading, in-place updates, and lifecycle management. Finally, the integration roadmap was shared, detailing milestones for Beta readiness, task ownership, and risk mitigation, before concluding with an open Q&A session.
+
+Video Records:
+
+- [2026-06-25-topic](https://youtu.be/WFLZdCIG85s)
 
 ### 2026/06/11
 
