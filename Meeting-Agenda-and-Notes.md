@@ -1,6 +1,6 @@
 ## Community Meeting Minutes
 
-### 2026/07/09
+### 2026/07/23
 
 Topic:
 
@@ -20,7 +20,37 @@ TBD
 
 Video Records:
 
-- [2026-07-09-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+- [2026-07-23-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+
+### 2026/07/09
+
+Topic:
+
+Test Framework Migration: Automated PR Workflow Code Walkthrough & Curvine x Fluid Progress Sync
+
+Speaker:
+
+- @车漾, @Curvine Team, @基国鼎
+
+Attendees:
+
+- @顾荣
+- @车漾
+- @刘志强
+- @jl
+- @刘纪凤(北城)
+- @闾泽军
+- @徐博涛
+- @基国鼎
+- @吴江鹏
+
+Minutes:
+
+The Fluid Bi-weekly Meeting on July 9th focused on the automated PR workflow for test framework migration and the latest progress of the Curvine x Fluid joint development. The session provided a deep dive into the OpenCode-based automated workflow from a repository perspective, detailing a micro-level analysis of how various modules collaborate to execute the end-to-end process of test migration, automated PR creation, and automated Bot review handling. Following the technical walkthrough, the community synced on the latest developments of the Curvine x Fluid integration, sharing phase achievements in feature alignment, scenario validation, and subsequent development plans. The update provided clear visibility into the current progression of this initiative and highlighted specific community collaboration opportunities, before concluding with an open Q&A session.
+
+Video Records:
+
+- [2026-07-09-topic](https://youtu.be/1bFSAjKx92E)
 
 ### 2026/06/25
 
