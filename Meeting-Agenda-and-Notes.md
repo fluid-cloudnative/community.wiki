@@ -1,6 +1,6 @@
 ## Community Meeting Minutes
 
-### 2026/07/23
+### 2026/08/20
 
 Topic:
 
@@ -20,7 +20,37 @@ TBD
 
 Video Records:
 
-- [2026-07-23-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+- [2026-08-20-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+
+### 2026/08/06
+
+Topic:
+
+China Merchants Bank × Fluid Community Practice Sharing & Exploring New Cloud-Native Data Acceleration Capabilities
+
+Speaker:
+
+- @曹一凡
+
+Attendees:
+
+- @顾荣
+- @车漾
+- @高梓博
+- @吴春阳
+- @曹一凡
+- @基国鼎
+- @milv
+- @allan
+
+Minutes:
+
+This Fluid Bi-weekly Meeting focused on the latest progress of Fluid in cloud-native data acceleration and its production practices in AI training and inference scenarios. The session covered recent technical developments including dynamic dataset mounting, model prefetching, the Generic Cache Runtime, and distributed KV Cache acceleration. Performance results showed that Fluid significantly reduced large-model loading time and improved inference latency and throughput. China Merchants Bank also shared its production deployment experience, including high-performance storage integration, RDMA and ARM support, and optimizations for large-scale model loading. In practice, the solution improved model cold-start speed by over 50%, increased concurrent model-fetch throughput by more than 10×, and raised average AI accelerator utilization by over 30%. The meeting concluded with discussions on future community collaboration and broader adoption of Fluid in production AI infrastructure.
+
+
+Video Records:
+
+- [2026-08-06-topic](https://youtu.be/X2Wz5hflAcc)
 
 ### 2026/07/09
 
