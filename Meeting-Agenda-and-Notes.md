@@ -1,6 +1,6 @@
 ## Community Meeting Minutes
 
-### 2026/08/20
+### 2026/09/03
 
 Topic:
 
@@ -21,6 +21,38 @@ TBD
 Video Records:
 
 - [2026-08-20-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+
+
+### 2026/08/20
+
+Topic:
+
+Mooncake × Fluid Integration in Practice: Exploring Access Mechanisms for Mount-Free Caching Systems
+
+Speaker:
+
+- @徐博涛
+
+Attendees:
+
+- @顾荣
+- @徐博涛
+- @吴春阳
+- @徐之浩
+- @刘志强
+- @高梓博
+
+Minutes:
+
+This Fluid Bi-Weekly Meeting focused on the integration practice between Mooncake and Fluid, exploring how mount-free caching systems can be supported in cloud-native environments. The session introduced Mooncake’s distributed KV cache architecture, Fluid’s existing Dataset-based data acceleration model, and the challenges encountered when integrating service-oriented cache systems without filesystem mounting.
+
+The discussion covered the implementation process, including Fluid deployment, Dataset and Cache Runtime Class configuration, application-side cache access, and cross-pod/cross-node data validation. Experimental results demonstrated that Mooncake cache read and write operations worked correctly in Kubernetes environments without relying on FUSE mounting mechanisms.
+
+The meeting also discussed future architectural improvements, including webhook-based injection of cache connection information, annotation-driven Dataset association, and reducing unnecessary dependencies on PVC and CSI components in mount-free scenarios. These approaches could extend Fluid from traditional storage mounting toward a more flexible cache orchestration framework for AI workloads. The session concluded with plans for further optimization, documentation, and potential upstream contributions to improve Fluid’s support for diverse caching systems.
+
+Video Records:
+
+- [2026-08-20-topic](https://youtu.be/YuNdyhZX23w)
 
 ### 2026/08/06
 
