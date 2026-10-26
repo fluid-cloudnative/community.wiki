@@ -1,6 +1,6 @@
 ## Community Meeting Minutes
 
-### 2026/09/03
+### 2026/11/06
 
 Topic:
 
@@ -20,8 +20,54 @@ TBD
 
 Video Records:
 
-- [2026-08-20-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+- TBD
 
+### 2026/10/23
+
+Topic:
+
+Fluid-Sinapis: LLM Agent-Based Elastic Cache Management for Fluid
+
+Speaker:
+
+- @刘建东
+- @陈鹏奇
+
+Attendees:
+
+- @顾荣
+- @车漾
+- @刘建东
+- @陈鹏奇
+- @徐之浩
+- @张潇
+- @杨金鑫
+- @高梓博
+- @姜泽轩
+- @王盼盼
+- @杨烁
+- @江桃健
+- @周宇欣
+- @李晋明
+- @苗西南
+- @窦翊恒
+- @徐恺睿
+- @王博
+- @闵甜
+
+Minutes:
+
+The 95th Fluid Bi-Weekly Meeting introduced Fluid-Sinapis, an elastic cache management system built on an LLM agent framework, presented by the Sinapis team and Fluid open-source community developers. The session addressed the challenges of metric integration and observability, limited intelligent cache decision-making, and the lack of flexibility in manual Fluid operations under large-scale, multi-tenant workloads with significant traffic fluctuations.
+
+The system uses pluggable plugins to collect Fluid metrics, Kubernetes cluster metrics, and external business metrics, storing them in a standard Prometheus format to provide a unified data foundation for LLM and Agent decisions. At its core, an Agent Loop periodically reads monitoring metrics, and Sinapis selects an appropriate LLM to analyze the current cache state. The agent loads built-in or user-defined policy Skills as needed and generates a structured cache optimization execution plan. Sinapis then performs a second LLM selection to validate the plan for reasonableness and feasibility before invoking execution Skills to apply changes to Fluid resources.
+
+The sharing covered the system's autonomous sensing and planning capabilities, with the goal of dynamically matching cache resources to business traffic through automatic scale-out during peaks and scale-in during quiet periods without manual intervention. The demo portion covered automatic file caching and cache scale-out, alongside discussion of Fluid, cloud-native MaaS platforms, and AI for System open-source collaboration.
+
+Video Records:
+
+- [2026-08-20-topic](https://youtu.be/dU2gP-AkF4Y)
+
+- TBD
 
 ### 2026/08/20
 
