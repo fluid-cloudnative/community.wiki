@@ -4,9 +4,9 @@ The Fluid Project holds bi-weekly community online meeting.
 
 **Meeting Application:** [DingTalk](https://www.dingtalk.com/en)
 
-**Meeting Id:** `372 785 8322`
+**Meeting Id:** `854 461 7145`
 
-**Time:** `16:00 Thursday, bi-weekly`
+**Time:** `17:00 Wednesday, bi-weekly`
 
 **Time zone:** `Beijing, Shanghai`
 
@@ -25,7 +25,7 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 ***
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
-| 2026/11/06 16:00 | TBD | TBD | TBD | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20261106) |
+| 2026/11/04 17:00 | TBD | TBD | Fluid-Sinapis: Component Design of an LLM Agent–Based Intelligent Cloud-Native Cache Management System | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20261104) |
 | 2026/10/23 16:00 | @南芥智能团队<br>@Fluid 开源社区开发者 | @顾荣<br>@车漾<br>@刘建东<br>@陈鹏奇<br>@徐之浩<br>@张潇<br>@杨金鑫<br>@高梓博<br>@姜泽轩<br>@王盼盼<br>@杨烁<br>@江桃健<br>@周宇欣<br>@李晋明<br>@苗西南<br>@窦翊恒<br>@徐恺睿<br>@王博<br>@闵甜 | Fluid-Sinapis: LLM Agent-Based Elastic Cache Management for Fluid | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20261023) |
 | 2026/08/20 20:00 | @徐博涛 | @顾荣<br>@徐博涛<br>@吴春阳<br>@徐之浩<br>@刘志强<br>@高梓博 | Mooncake × Fluid Integration in Practice: Exploring Access Mechanisms for Mount-Free Caching Systems | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20260820) |
 | 2026/08/06 20:00 | @曹一凡 | @顾荣<br>@车漾<br>@吴春阳<br>@高梓博<br>@曹一凡<br>@基国鼎<br>@milv<br>@allan | China Merchants Bank × Fluid Community Practice Sharing & Exploring New Cloud-Native Data Acceleration Capabilities | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20260806) |

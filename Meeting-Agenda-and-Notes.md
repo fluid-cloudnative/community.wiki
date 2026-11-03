@@ -1,10 +1,10 @@
 ## Community Meeting Minutes
 
-### 2026/11/06
+### 2026/11/04
 
 Topic:
 
-TBD
+Fluid-Sinapis: Component Design of an LLM Agent–Based Intelligent Cloud-Native Cache Management System
 
 Speaker:
 
@@ -16,7 +16,7 @@ TBD
 
 Minutes:
 
-TBD
+This session of the Fluid biweekly meeting will present the open-source design of the Fluid-Sinapis intelligent caching component, sharing how we moved from the prototype system demonstrated last time to building a component project with a clear architecture that is easy to deploy and convenient for iterative development. Last time we introduced Fluid's application in cloud MaaS scenarios and demonstrated automatic model file preloading and autoscaling. This time we will go further and cover the project design, workflows, and usage methods abstracted from these capabilities.
 
 Video Records:
 
@@ -65,9 +65,7 @@ The sharing covered the system's autonomous sensing and planning capabilities, w
 
 Video Records:
 
-- [2026-08-20-topic](https://youtu.be/dU2gP-AkF4Y)
-
-- TBD
+- [2026-10-23-topic](https://youtu.be/dU2gP-AkF4Y)
 
 ### 2026/08/20
 
