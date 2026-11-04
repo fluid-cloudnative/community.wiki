@@ -1,5 +1,27 @@
 ## Community Meeting Minutes
 
+### 2026/11/19
+
+Topic:
+
+TBD
+
+Speaker:
+
+TBD
+
+Attendees:
+
+TBD
+
+Minutes:
+
+TBD
+
+Video Records:
+
+- [2026-11-19-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+
 ### 2026/11/04
 
 Topic:
@@ -8,11 +30,28 @@ Fluid-Sinapis: Component Design of an LLM Agent–Based Intelligent Cloud-Native
 
 Speaker:
 
-- TBD
+- @刘建东
+- @陈鹏奇
 
 Attendees:
 
-TBD
+- @顾荣
+- @车漾
+- @刘建东
+- @陈鹏奇
+- @王盼盼
+- @杨金鑫
+- @李晋明
+- @周盛文
+- @徐恺睿
+- @王博
+- @闵甜
+- @姜泽轩
+- @窦翊恒
+- @基国鼎
+- @杨烁
+- @江桃健
+- @王佳国
 
 Minutes:
 
@@ -20,7 +59,7 @@ This session of the Fluid biweekly meeting will present the open-source design o
 
 Video Records:
 
-- TBD
+- [2026-11-04-topic](https://youtu.be/oZj7SecMLOg)
 
 ### 2026/10/23
 
