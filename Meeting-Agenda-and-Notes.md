@@ -1,10 +1,10 @@
 ## Community Meeting Minutes
 
-### 2026/11/19
+### 2026/11/26
 
 Topic:
 
-TBD
+Fluid-Sinapis: Enriching Agent Decision Context with On-Demand Retrieval of Past Operational Cases
 
 Speaker:
 
@@ -16,11 +16,13 @@ TBD
 
 Minutes:
 
-TBD
+This session covers how Fluid-Sinapis uses past operational cases to inform agent decisions. Maintainers document observed symptoms, troubleshooting steps, actions taken, and verification results. The agent initially receives only a brief case index. When it encounters a similar situation, it retrieves the relevant case details and considers them alongside current observations and policy rules.
+
+A comparison illustrates how case retrieval can change a decision: stale metrics appeared to satisfy the policy conditions, but after consulting a relevant case, the agent rechecked the data source and deferred action because the available evidence was insufficient.
 
 Video Records:
 
-- [2026-11-19-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+- [2026-11-26-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
 
 ### 2026/11/04
 
