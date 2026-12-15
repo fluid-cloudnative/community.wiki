@@ -1,14 +1,14 @@
 ## Community Meeting Minutes
 
-### 2026/12/10
+### 2026/12/16
 
 Topic:
 
-TBD
+Fluid-Sinapis: Improving Agent Decision-Making and Execution Through Execution Feedback and State Checks
 
 Speaker:
 
-TBD
+@徐恺睿
 
 Attendees:
 
@@ -16,11 +16,13 @@ TBD
 
 Minutes:
 
-TBD
+This session presents two improvements to Fluid-Sinapis intelligent cache management: Agent Events and executor state checks. Building on the previous session about retrieving past operational cases, it shows how an agent can use the previous round's execution results to inform its next decision. Agent Events record actions and their results step by step, while the executor rechecks cluster state before acting to ensure that the plan's conditions still hold.
+
+Two experiments demonstrate these improvements: one replays a cache-prewarming timeout to show how the agent incorporates prior actions into its next decision; the other changes replica state after plan review to show how the executor detects and blocks a scale-in operation that is no longer valid.
 
 Video Records:
 
-- [2026-12-10-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+- [2026-12-16-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
 
 ### 2026/11/26
 
