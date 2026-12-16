@@ -6,7 +6,7 @@ The Fluid Project holds bi-weekly community online meeting.
 
 **Meeting Id:** `512 584 9801`
 
-**Time:** `17:00 Wednesday, bi-weekly`
+**Time:** `17:00 Thursday, bi-weekly`
 
 **Time zone:** `Beijing, Shanghai`
 
@@ -25,7 +25,8 @@ If you want to add your proposed agenda items, demo or feature requests, please 
 ***
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
-| 2026/12/16 17:00 | @徐恺睿 | TBD | Fluid-Sinapis: Improving Agent Decision-Making and Execution Through Execution Feedback and State Checks | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20261216) |
+| 2026/12/31 17:00 | TBD | TBD | TBD | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20261231) |
+| 2026/12/16 17:00 | @徐恺睿 | @顾荣<br>@车漾<br>@徐恺睿<br>@高梓博<br>@张建峰<br>@姜泽轩<br>@谭嘉成<br>@王盼盼<br>@李晋明<br>@窦翊恒<br>@基国鼎<br>@徐博涛 | Fluid-Sinapis: Improving Agent Decision-Making and Execution Through Execution Feedback and State Checks | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20261216) |
 | 2026/11/26 17:20 | @徐恺睿 | @顾荣<br>@车漾<br>@徐恺睿<br>@高梓博<br>@吴江鹏<br>@窦翊恒<br>@苗西南<br>@基国鼎<br>@杨金鑫<br>@陈鹏奇<br>@周盛文<br>@王博<br>@杨烁<br>@宋盛叶 | Fluid-Sinapis: Enriching Agent Decision Context with On-Demand Retrieval of Past Operational Cases | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20261126) |
 | 2026/11/04 17:00 | @刘建东<br>@陈鹏奇 | @顾荣<br>@车漾<br>@刘建东<br>@陈鹏奇<br>@王盼盼<br>@杨金鑫<br>@李晋明<br>@周盛文<br>@徐恺睿<br>@王博<br>@闵甜<br>@姜泽轩<br>@窦翊恒<br>@基国鼎<br>@杨烁<br>@江桃健<br>@王佳国 | Fluid-Sinapis: Component Design of an LLM Agent–Based Intelligent Cloud-Native Cache Management System | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20261104) |
 | 2026/10/23 16:00 | @南芥智能团队<br>@Fluid 开源社区开发者 | @顾荣<br>@车漾<br>@刘建东<br>@陈鹏奇<br>@徐之浩<br>@张潇<br>@杨金鑫<br>@高梓博<br>@姜泽轩<br>@王盼盼<br>@杨烁<br>@江桃健<br>@周宇欣<br>@李晋明<br>@苗西南<br>@窦翊恒<br>@徐恺睿<br>@王博<br>@闵甜 | Fluid-Sinapis: LLM Agent-Based Elastic Cache Management for Fluid | [Minutes & Record](https://github.com/fluid-cloudnative/community/wiki/Meeting-Agenda-and-Notes#20261023) |

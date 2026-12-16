@@ -1,5 +1,27 @@
 ## Community Meeting Minutes
 
+### 2026/12/31
+
+Topic:
+
+TBD
+
+Speaker:
+
+TBD
+
+Attendees:
+
+TBD
+
+Minutes:
+
+TBD
+
+Video Records:
+
+- [2026-12-31-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+
 ### 2026/12/16
 
 Topic:
@@ -12,7 +34,18 @@ Speaker:
 
 Attendees:
 
-TBD
+- @顾荣
+- @车漾
+- @徐恺睿
+- @高梓博
+- @张建峰
+- @姜泽轩
+- @谭嘉成
+- @王盼盼
+- @李晋明
+- @窦翊恒
+- @基国鼎
+- @徐博涛
 
 Minutes:
 
@@ -22,7 +55,7 @@ Two experiments demonstrate these improvements: one replays a cache-prewarming t
 
 Video Records:
 
-- [2026-12-16-topic](https://github.com/fluid-cloudnative/community/wiki/Meeting-Schedule)
+- [2026-12-16-topic](https://youtu.be/ohK6S3JC_mg)
 
 ### 2026/11/26
 
